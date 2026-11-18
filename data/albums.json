@@ -1,0 +1,74 @@
+{
+  "projects": {
+    "Trumpet": {"title":"SKanunsyo","desc":"𝘼 𝙙𝙚𝙡𝙖𝙮 𝙞𝙨 𝙣𝙤𝙩 𝙖 𝙙𝙚𝙣𝙞𝙖𝙡; 𝙞𝙩 𝙞𝙨 𝙖 𝙧𝙚𝙙𝙞𝙧𝙚𝙘𝙩𝙞𝙤𝙣 𝙩𝙤𝙬𝙖𝙧𝙙 𝙨𝙤𝙢𝙚𝙩𝙝𝙞𝙣𝙜 𝙗𝙚𝙩𝙩𝙚𝙧. ✨Hindi man naisakatuparan ang mga programang inihanda ng Sangguniang Kabataan para sa selebrasyon ng ating taunang fiesta noong nakaraang Abril, hindi naman napunta sa wala ang nakalaang pondo para rito.","tag":"Social Welfare","year":"August 4 2026","order":1,"fb":"https://www.facebook.com/share/p/1EpSAhUjhT/"},
+    
+    "School-Supplies": {"title":"School Supplies Drive",
+    "desc":"Sa ikatlong pagkakataon, muli na namang nakapagbahagi ng school supplies ang Sangguniang Kabataan ng Garit Norte para sa ating mga mag-aaral mula Grade 7 hanggang 4th Year College",
+    "tag":"Education","year":"June 08 2026","order":2, "fb":"https://www.facebook.com/share/p/1B6qveUhbo/"},
+
+    "SKamera Phase 3": {"title":"SKamera Phase 3","desc":"Hindi lang Phase 1, hindi lang Phase 2 kundi umabot na tayo sa Phase 3!🎥SKamera na hindi lang simpleng proyekto kung hindi patunay na kapag SK ang gumalaw ramdam agad ang resulta!","tag":"Culture","year":"April 13 2026","order":4, "fb":"https://www.facebook.com/share/p/18rBHKf1jZ/"},
+
+    "Budget":
+    {"title":"SKamera",
+    "desc":"Hindi lang Phase 1, hindi lang Phase 2 kundi umabot na tayo sa Phase 3!🎥SKamera na hindi lang simpleng proyekto kung hindi patunay na kapag SK ang gumalaw ramdam agad ang resulta!",
+    "tag":"Culture","year":"April 13 2026",
+    "order":3,
+    "fb":"https://www.facebook.com/share/p/18rBHKf1jZ/"},
+
+    "SKaratula":
+    {"title":"SKaratula",
+    "desc":"𝗦𝗞𝗮𝗿𝗮𝘁𝘂𝗹𝗮: Sa Maliit na Tanda, Nagsisimula ang Malaking Kaayusan",
+    "tag":"Culture","year":"February 23 2026",
+    "order":4,
+    "fb":"https://www.facebook.com/share/p/1HxjaHfEd5/"},
+
+    "Tentastic Round 2":
+    {"title":"Tentastic Round 2",
+    "desc":"SK Silong para sa lahat!",
+    "tag":"Culture","year":"August 10 2025",
+    "order":5,
+    "fb":"https://www.facebook.com/share/p/1ERuta5c6d/"},
+
+    "SKamera Phase 2":
+    {"title":"SKamera Phase 2",
+    "desc":"𝐀𝐧𝐠 𝐬𝐞𝐠𝐮𝐫𝐢𝐝𝐚𝐝 𝐚𝐲 𝐤𝐚𝐫𝐚𝐩𝐚𝐭𝐚𝐧. 𝐀𝐧𝐠 𝐩𝐚𝐠𝐤𝐢𝐥𝐨𝐬 𝐚𝐲 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐢𝐥𝐢𝐝𝐚𝐝. 𝐊𝐚𝐲𝐚'𝐭 𝐰𝐚𝐥𝐚𝐧𝐠 𝐦𝐚𝐤𝐚𝐡𝐚𝐡𝐚𝐝𝐥𝐚𝐧𝐠 𝐬𝐚 𝐥𝐚𝐲𝐮𝐧𝐢𝐧 𝐧𝐚𝐦𝐢𝐧𝐠 𝐦𝐚𝐢𝐛𝐢𝐠𝐚𝐲 𝐚𝐧𝐠 𝐧𝐚𝐫𝐚𝐫𝐚𝐩𝐚𝐭 𝐩𝐚𝐫𝐚 𝐬𝐚 𝐥𝐚𝐡𝐚𝐭.",
+    "tag":"Culture","year":"July 26 2025",
+    "order":6,
+    "fb":"https://www.facebook.com/share/p/1JgTBQX6Tu/"},
+
+    "Cleaning Materials":
+    {"title":"Cleaning Materials",
+    "desc":"𝗠𝗮𝗹𝗶𝗻𝗶𝘀 𝗻𝗮 𝗣𝗮𝗮𝗿𝗮𝗹𝗮𝗻, 𝗠𝗮𝗹𝘂𝘀𝗼𝗴 𝗻𝗮 𝗣𝗮𝗴-𝗮𝗮𝗿𝗮𝗹! ",
+    "tag":"Culture", "year":"March 20 2026",
+    "order":7,
+    "fb":"https://www.facebook.com/share/p/19z9JdhGg4/"}
+},
+
+
+
+
+  "gallery": {
+    "SKeer-Fest 2026":
+    {"title":"SKeer-Fest 2026",
+    "desc":"Highlights from the event",
+    "year":"October 30 2026",
+    "order":1},
+    
+    "Anti-Rabies Vaccination Drive": 
+    {"title":"Anti-Rabies Vaccination Drive",
+    "desc":"Highlights from the event",
+    "year":"March 20 2026","order":2},
+
+    "SKeer-Fest 2025": 
+    {"title":"SKeer-Fest 2025",
+    "desc":"Highlights from the event",
+    "year":"October 30 2025","order":3},
+
+    "Awards": 
+    {"title":"Most Accomplished Sangguniang Kabataan 2025",
+    "desc":"Highlights from the event",
+    "year":"October 30 2025","order":4}
+
+
+  }
+}

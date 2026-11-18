@@ -35,21 +35,17 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--nav-h);backgrou
 #hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,30,10,.7) 0%,rgba(10,30,10,.45) 40%,rgba(10,30,10,0) 70%)}
 .hero-inner{position:relative;z-index:1;width:100%;max-width:1200px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2rem}
 .hero-text{text-align:center;width:100%}
-.hero-badge{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);color:white;font-family:'Poppins',sans-serif;font-size:.75rem;font-weight:600;letter-spacing:.05em;padding:.3rem .85rem;border-radius:20px;margin-bottom:1.25rem}
-#hero h1{font-size:clamp(2rem,8vw,4.5rem);font-weight:800;color:white;line-height:1.05;margin:0 0 .75rem}
+.hero-badge{display:inline-block;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.6);color:white;font-family:'Poppins',sans-serif;font-size:.75rem;font-weight:600;letter-spacing:.05em;padding:.3rem .85rem;border-radius:20px;margin-bottom:1.25rem;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+#hero h1{font-size:clamp(2rem,8vw,4.5rem);font-weight:800;color:white;line-height:1.05;margin:0 0 .75rem;text-shadow:0 2px 12px rgba(0,0,0,.55)}
 #hero h1 span{color:var(--gold)}
-.hero-sub{font-size:clamp(.9rem,3.5vw,1.1rem);color:rgba(255,255,255,.85);max-width:42ch;margin:0 auto 2rem;line-height:1.6}
+.hero-sub{font-size:clamp(.9rem,3.5vw,1.1rem);color:#fff;max-width:42ch;margin:0 auto 2rem;line-height:1.6;text-shadow:0 1px 6px rgba(0,0,0,.7)}
 .hero-cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--gold);color:var(--ink);font-family:'Poppins',sans-serif;font-weight:700;font-size:.9rem;padding:.8rem 1.75rem;border-radius:8px;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 20px rgba(240,180,41,.4)}
 .hero-cta:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(240,180,41,.5)}
 .hero-visual{width:100%;max-width:280px;display:flex;align-items:center;justify-content:center}
 .hero-spin{width:100%;height:auto}
-.hero-scroll{position:absolute;bottom:1.25rem;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.6);font-size:.75rem;font-family:'Poppins',sans-serif;display:flex;flex-direction:column;align-items:center;gap:.35rem;z-index:1}
-.hero-scroll i{font-size:1rem;animation:bounce 2s infinite}
+.hero-scroll{position:absolute;bottom:1.25rem;left:50%;transform:translateX(-50%);color:#fff;background:rgba(0,0,0,.4);padding:.35rem .7rem;border-radius:20px;text-shadow:0 1px 3px rgba(0,0,0,.6);font-size:.75rem;font-family:'Poppins',sans-serif;display:flex;flex-direction:column;align-items:center;gap:.35rem;z-index:1}
+.hero-scroll i{font-size:1rem;color:#fff;animation:bounce 2s infinite}
 @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
-
-.hero-badge{background:rgba(0,0,0,.45);border-color:rgba(255,255,255,.6);text-shadow:0 1px 3px rgba(0,0,0,.6)}
-#hero h1{text-shadow:0 2px 12px rgba(0,0,0,.55)}
-.hero-sub{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)}
 
 /* SECTIONS */
 section{padding:clamp(2.5rem,6vw,5rem) clamp(1rem,4vw,3rem);width:100%;overflow-x:hidden}
@@ -94,8 +90,8 @@ section{padding:clamp(2.5rem,6vw,5rem) clamp(1rem,4vw,3rem);width:100%;overflow-
 
 /* MEMBERS */
 #members{background:var(--bg)}
-.org-wrap{max-width:1600px;margin:0 auto;overflow-x:auto;overflow-y:visible;-webkit-overflow-scrolling:touch;padding-bottom:1rem;scroll-snap-type:x proximity}
-.org-row{min-width:max-content}
+.org-wrap{max-width:1600px;margin:0 auto;overflow-x:auto;overflow-y:visible;-webkit-overflow-scrolling:touch;padding-bottom:1rem}
+.org-row{display:flex;justify-content:center;align-items:flex-start;gap:1.25rem;flex-wrap:nowrap;min-width:max-content}
 .member-card{background:var(--white);border-radius:var(--radius);border:1.5px solid var(--green-light);padding:1.25rem .85rem 1rem;text-align:center;box-shadow:var(--card-shadow);transition:transform .2s;width:200px;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-start;min-height:240px}
 .member-card:hover{transform:translateY(-3px)}
 .member-photo{width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0 auto .75rem;border:3px solid var(--green);background:var(--green-light)}
@@ -104,7 +100,6 @@ section{padding:clamp(2.5rem,6vw,5rem) clamp(1rem,4vw,3rem);width:100%;overflow-
 .member-pos{font-size:.74rem;color:var(--green-dark);font-weight:600;margin-top:.2rem}
 .member-chairman{border-top:4px solid var(--gold)}
 .member-chairman .member-pos{color:#9a6e00}
-.org-row{display:flex;justify-content:center;align-items:flex-start;gap:1.25rem;flex-wrap:nowrap}
 .org-node{display:flex;flex-direction:column;align-items:center;width:200px;flex-shrink:0}
 .org-line-v{width:2px;height:36px;background:var(--green-light);flex-shrink:0}
 .org-line-v-short{width:2px;height:24px;background:var(--green-light);flex-shrink:0}
@@ -114,12 +109,17 @@ section{padding:clamp(2.5rem,6vw,5rem) clamp(1rem,4vw,3rem);width:100%;overflow-
 
 /* GALLERY */
 #gallery{background:var(--white)}
-.gal-carousel{overflow:hidden;width:100%;margin:2rem 0 0;padding:.5rem 0 1rem}
-.gal-track{display:flex;width:max-content;animation:galScroll 90s linear infinite}
-.gal-track .proj-card{width:300px;flex-shrink:0;margin-right:1rem}
-.gal-carousel:hover .gal-track{animation-play-state:paused}
-@keyframes galScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.gal-carousel{position:relative;overflow:hidden;margin:2rem 0 0;padding:0}
+.gal-track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:none;scroll-behavior:auto;padding:.5rem clamp(1rem,4vw,3rem) 1rem;scrollbar-width:none}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-track .proj-card{width:300px;flex-shrink:0;margin:0}
+.gal-track .proj-thumb{aspect-ratio:4/3}
 .gal-grid .card-grid{grid-template-columns:repeat(2,1fr);max-width:1100px;margin:1.5rem auto 0}
+.round-btn{position:absolute;width:42px;height:42px;border-radius:50%;border:none;background:rgba(255,255,255,.92);color:var(--ink);box-shadow:var(--card-shadow);cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:5;transition:background .2s,color .2s}
+.round-btn:hover{background:var(--green-dark);color:#fff}
+.gal-arr{top:45%;transform:translateY(-50%)}
+.gal-arr.prev{left:.5rem}
+.gal-arr.next{right:.5rem}
 
 /* BUDGET */
 #budget{background:var(--bg)}
@@ -177,8 +177,8 @@ footer strong{color:rgba(255,255,255,.8)}
 .modal-slide.active{opacity:1}
 .modal-slide img{width:100%;height:100%;object-fit:contain}
 .modal-slide-fb{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.3);font-size:2.5rem}
-.modal-arr{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.25);color:white;border:2px solid rgba(255,255,255,.3);cursor:pointer;z-index:10;display:flex;align-items:center;justify-content:center;font-size:1rem;transition:background .2s;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-.modal-arr:hover{background:rgba(18, 146, 54, 0.5)}
+.modal-arr{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.25);color:white;border:2px solid rgba(255,255,255,.3);cursor:pointer;z-index:10;display:flex;align-items:center;justify-content:center;font-size:1rem;transition:background .2s;touch-action:manipulation}
+.modal-arr:hover{background:rgba(18,146,54,.5)}
 .modal-arr.prev{left:.75rem}
 .modal-arr.next{right:.75rem}
 .modal-dots{position:absolute;bottom:.6rem;left:50%;transform:translateX(-50%);display:flex;gap:.35rem;flex-wrap:wrap;justify-content:center;max-width:90%}
@@ -187,11 +187,29 @@ footer strong{color:rgba(255,255,255,.8)}
 .modal-info{padding:1rem 1.25rem 1.25rem;overflow-y:auto;flex-shrink:0}
 .modal-title{font-family:'Poppins',sans-serif;font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:.35rem}
 .modal-body{font-size:.87rem;color:var(--ink-soft);line-height:1.6}
-#budgetModal .budget-box{max-width:min(96vw,1400px)}
-#budgetModal .bSlideshow{aspect-ratio:auto;height:75svh;flex:1 1 auto}
-#budgetModal .modal-slide img{object-fit:contain;background:#111}
+#budgetModal .budget-box{max-width:min(96vw,1200px)}
+#budgetModal .bSlideshow{aspect-ratio:auto;height:72svh;flex:1 1 auto}
 
-/* RESPONSIVE TABLET */
+/* ALBUM VIEWER */
+.album-box{display:flex;flex-direction:column;max-height:92svh;max-width:min(96vw,1100px)}
+.album-scroll{overflow-y:auto;padding:1rem 1rem 1.25rem}
+.album-head{padding-right:2.5rem;margin-bottom:1rem}
+.album-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:4px}
+@media(min-width:640px){.album-grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:1024px){.album-grid{grid-template-columns:repeat(6,1fr)}}
+.album-grid button{aspect-ratio:1;border:0;padding:0;border-radius:0;overflow:hidden;cursor:pointer;background:var(--green-light)}
+.album-grid img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.album-grid button:hover img{transform:scale(1.06)}
+.zoom-overlay{display:none;position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.94);align-items:center;justify-content:center}
+.zoom-overlay.active{display:flex}
+.zoom-overlay img{max-width:92vw;max-height:86svh;object-fit:contain;border-radius:6px}
+.zoom-overlay .round-btn{background:rgba(255,255,255,.2);color:#fff}
+.zoom-close{top:.75rem;right:.75rem}
+.zoom-prev{left:.75rem;top:50%;transform:translateY(-50%)}
+.zoom-next{right:.75rem;top:50%;transform:translateY(-50%)}
+.zoom-count{position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);color:#fff;font-family:'Poppins',sans-serif;font-size:.9rem;background:rgba(0,0,0,.5);padding:.25rem .75rem;border-radius:20px}
+
+/* RESPONSIVE */
 @media(min-width:640px){
   nav{padding:0 clamp(1rem,4vw,2.5rem);gap:1rem}
   .nav-logo-fb{width:40px;height:40px}
@@ -201,9 +219,8 @@ footer strong{color:rgba(255,255,255,.8)}
   .card-grid{grid-template-columns:repeat(2,1fr);gap:1.25rem}
   .contact-grid{flex-direction:row}
   .form-row{grid-template-columns:1fr 1fr}
+  #hero{background-size:auto 100%;background-position:center top}
 }
-
-/* RESPONSIVE DESKTOP */
 @media(min-width:1024px){
   nav{padding:0 clamp(1.5rem,4vw,3rem)}
   .hero-inner{flex-direction:row;text-align:left;gap:clamp(2rem,4vw,4rem)}
@@ -216,49 +233,39 @@ footer strong{color:rgba(255,255,255,.8)}
   .gal-grid .card-grid{grid-template-columns:repeat(4,1fr)}
   .contact-grid{flex-direction:row}
 }
-
-/* MOBILE NAV */
 @media(max-width:767px){
   .nav-links{display:none;flex-direction:column;gap:.2rem;position:absolute;top:var(--nav-h);left:0;right:0;background:white;padding:.75rem 1.25rem 1rem;border-bottom:2px solid var(--green-light);box-shadow:0 8px 24px rgba(0,0,0,.08)}
   .nav-links.open{display:flex}
   .hamburger{display:flex}
-  .org-row{flex-wrap:nowrap}
-  .org-line-h{width:220px}
-  .org-line-h-wide{width:800px}
-
-  .org-wrap{margin-left:-1.25rem;margin-right:-1.25rem;padding-left:1.25rem;padding-right:1.25rem}
-.org-row{flex-direction:column;align-items:center;flex-wrap:nowrap;gap:1rem}
-.org-node{width:100%;max-width:320px}
-.org-line-v,.org-line-v-short{height:16px}
-.org-line-h,.org-line-h-wide,.org-line-h-wrap{display:none}
+  .org-row{flex-direction:column;align-items:center;flex-wrap:nowrap;gap:1rem;min-width:0}
+  .org-node{width:100%;max-width:320px}
+  .org-line-v,.org-line-v-short{height:16px}
+  .org-line-h,.org-line-h-wide,.org-line-h-wrap{display:none}
 }
-
-/* SMALL MOBILE */
 @media(max-width:479px){
   .about-stats{grid-template-columns:1fr 1fr}
   .card-grid{grid-template-columns:1fr}
   .form-row{grid-template-columns:1fr}
   .gal-track .proj-card{width:260px}
-.org-node{width:100%;max-width:340px}
-.member-card{width:100%;min-height:270px;padding:1.5rem 1.25rem 1.25rem}
-.member-photo{width:170px;height:170px}
-.member-photo-fb{width:170px;height:170px;font-size:4rem}
-.member-name{font-size:1.05rem}
-.member-pos{font-size:.9rem}
-  .org-line-h{width:170px}
-  .org-line-h-wide{width:600px}
+  .org-node{width:100%;max-width:340px}
+  .member-card{width:100%;min-height:270px;padding:1.5rem 1.25rem 1.25rem}
+  .member-photo{width:170px;height:170px}
+  .member-photo-fb{width:170px;height:170px;font-size:4rem}
+  .member-name{font-size:1.05rem}
+  .member-pos{font-size:.9rem}
   .modal-info{padding:.75rem 1rem 1rem}
   .modal-title{font-size:.95rem}
-
-  
-}
-
-@media(min-width:640px){
-  #hero{background-size:auto 100%;background-position:center top}
-}
-@media(max-width:639px){
   #hero{background-size:cover;background-position:center 20%}
 }
+
+.fb-link{display:inline-flex;align-items:center;gap:.4rem;margin-top:.7rem;background:#1877f2;color:#fff;font-size:.78rem;font-weight:600;padding:.4rem .75rem;border-radius:6px;text-decoration:none}
+.fb-link:hover{background:#0f5ec7}
+.fb-icon{width:34px;height:34px;justify-content:center;padding:0;font-size:1.1rem;margin-top:.7rem}
+
+
+.proj-card{display:flex;flex-direction:column}
+.proj-info{flex:1}
+.fb-icon{align-self:flex-end;margin:0 1rem 1rem 0}
 
 </style>
 </head>
@@ -322,28 +329,7 @@ footer strong{color:rgba(255,255,255,.8)}
       <h2 class="section-title">Projects &amp; Accomplishments</h2>
     </div>
   </div>
-  <div class="card-grid" id="projectGrid">
-    <div class="proj-card" onclick="openProjModal(0)"><div class="proj-thumb"><img src="images/projects/𝗦𝗞𝗲𝗲𝗿-𝗙𝗲𝘀𝘁/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-ghost"></i></div></div><div class="proj-info"><span class="proj-tag">Culture</span><div class="proj-title">SKeer Fest</div><div class="proj-desc">Halloween party for the community.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card" onclick="openProjModal(1)"><div class="proj-thumb"><img src="images/projects/Trumpet/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-hand-holding-heart"></i></div></div><div class="proj-info"><span class="proj-tag">Social Welfare</span><div class="proj-title">Lingap sa Kabataan</div><div class="proj-desc">Trumpet For Announcement</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i>August 2026</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card" onclick="openProjModal(2)"><div class="proj-thumb"><img src="images/projects/basura-mo/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-recycle"></i></div></div><div class="proj-info"><span class="proj-tag">Environment</span><div class="proj-title">Basura Mo, Sagot Ko</div><div class="proj-desc">Community-wide waste collection and segregation program.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2023</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card" onclick="openProjModal(3)"><div class="proj-thumb"><img src="images/projects/youth-summit/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-users"></i></div></div><div class="proj-info"><span class="proj-tag">Leadership</span><div class="proj-title">Youth Leadership Summit</div><div class="proj-desc">Seminar equipping youth leaders with governance skills and civic awareness.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2023</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(4)"><div class="proj-thumb"><img src="images/projects/sports-fest/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-trophy"></i></div></div><div class="proj-info"><span class="proj-tag">Sports</span><div class="proj-title">Barangay Sports Festival</div><div class="proj-desc">Annual sports event featuring basketball, volleyball, and track events.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(5)"><div class="proj-thumb"><img src="images/projects/livelihood/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-briefcase"></i></div></div><div class="proj-info"><span class="proj-tag">Livelihood</span><div class="proj-title">Livelihood Training Program</div><div class="proj-desc">Skills training for out-of-school youth covering food processing and entrepreneurship.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2023</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(6)"><div class="proj-thumb"><img src="images/projects/tree-planting/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-tree"></i></div></div><div class="proj-info"><span class="proj-tag">Environment</span><div class="proj-title">Tree Planting Activity</div><div class="proj-desc">Reforestation drive planting native tree species in vacant lots and creek areas.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2023</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(7)"><div class="proj-thumb"><img src="images/projects/tutoring/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-book-open"></i></div></div><div class="proj-info"><span class="proj-tag">Education</span><div class="proj-title">Libreng Tutoring Program</div><div class="proj-desc">Free academic tutoring for elementary and high school students.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2022</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(8)"><div class="proj-thumb"><img src="images/projects/Anti-Rabies Vaccination Drive/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-syringe"></i></div></div><div class="proj-info"><span class="proj-tag">Health</span><div class="proj-title">Anti-Rabies Vaccination Drive</div><div class="proj-desc">Free anti-rabies vaccination for pets and animals in the barangay.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(9)"><div class="proj-thumb"><img src="images/projects/Cleaning Materials/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-broom"></i></div></div><div class="proj-info"><span class="proj-tag">Community</span><div class="proj-title">Cleaning Materials Distribution</div><div class="proj-desc">Distribution of cleaning materials to households in the barangay.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2023</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(10)"><div class="proj-thumb"><img src="images/projects/Distribution of School Supplies/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-pencil"></i></div></div><div class="proj-info"><span class="proj-tag">Education</span><div class="proj-title">Distribution of School Supplies</div><div class="proj-desc">Free school supplies given to indigent students in the barangay.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2023</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(11)"><div class="proj-thumb"><img src="images/projects/kk assembly/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-people-group"></i></div></div><div class="proj-info"><span class="proj-tag">Governance</span><div class="proj-title">KK Assembly</div><div class="proj-desc">Katipunan ng Kabataan general assembly for youth participation in governance.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(12)"><div class="proj-thumb"><img src="images/projects/MostAccomplishedSK/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-award"></i></div></div><div class="proj-info"><span class="proj-tag">Achievement</span><div class="proj-title">Most Accomplished SK</div><div class="proj-desc">Recognition as one of the most accomplished SK chapters in the municipality.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(13)"><div class="proj-thumb"><img src="images/projects/National Learning Camp/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-campground"></i></div></div><div class="proj-info"><span class="proj-tag">Education</span><div class="proj-title">National Learning Camp</div><div class="proj-desc">Youth learning camp fostering academic excellence and leadership skills.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(14)"><div class="proj-thumb"><img src="images/projects/Pabasa/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-church"></i></div></div><div class="proj-info"><span class="proj-tag">Culture</span><div class="proj-title">Pabasa</div><div class="proj-desc">Traditional Pabasa ng Pasyon during Holy Week in partnership with the community.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(15)"><div class="proj-thumb"><img src="images/projects/SK Fest Celebration 2024/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-star"></i></div></div><div class="proj-info"><span class="proj-tag">Celebration</span><div class="proj-title">SK Fest Celebration 2024</div><div class="proj-desc">Annual SK anniversary celebration featuring performances and community activities.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(16)"><div class="proj-thumb"><img src="images/projects/SK Fest Celebration 2025/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-star"></i></div></div><div class="proj-info"><span class="proj-tag">Celebration</span><div class="proj-title">SK Fest Celebration 2025</div><div class="proj-desc">Annual SK anniversary celebration featuring performances and community activities.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2025</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(17)"><div class="proj-thumb"><img src="images/projects/SK Tentastic/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-music"></i></div></div><div class="proj-info"><span class="proj-tag">Culture</span><div class="proj-title">SK Tentastic</div><div class="proj-desc">Talent showcase featuring youth performers from Garit Norte.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(18)"><div class="proj-thumb"><img src="images/projects/SKamera/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-camera"></i></div></div><div class="proj-info"><span class="proj-tag">Media</span><div class="proj-title">SKamera</div><div class="proj-desc">Youth photography and media literacy program for Garit Norte youth.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    <div class="proj-card hidden" onclick="openProjModal(19)"><div class="proj-thumb"><img src="images/projects/SKaratula/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-masks-theater"></i></div></div><div class="proj-info"><span class="proj-tag">Arts</span><div class="proj-title">SKaratula</div><div class="proj-desc">Theater arts and street play program showcasing youth talent and creativity.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View Photos <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-  </div>
+  <div class="card-grid" id="projectGrid"></div>
   <div class="load-more-wrap"><button class="btn-load" id="loadMoreProjects" onclick="loadMore('projectGrid','loadMoreProjects')"><i class="fa-solid fa-plus"></i> Load More Projects</button></div>
 </section>
 
@@ -356,7 +342,7 @@ footer strong{color:rgba(255,255,255,.8)}
   <div class="org-wrap" style="margin-top:1.5rem">
     <div class="org-row">
       <div class="org-node">
-        <div class="member-card member-chairman" data-bio="Elected SK Chairman of Barangay Garit Norte. Leads the youth council and oversees all SK programs." data-contact="garitnorte00@gmail.com" data-term="2023 – 2026" data-fb="Jerwaye Pascua" data-purok="Purok 4">
+        <div class="member-card member-chairman" data-bio="Elected SK Chairman of Barangay Garit Norte. Leads the youth council and oversees all SK programs." data-contact="jerwaynepascua12@gmail.com" data-term="2023 – 2028" data-fb="Jerwaye Pascua" data-purok="Purok 4">
           <img class="member-photo" src="images/members/chairman.jpg" alt="SK Chairman" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
           <div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div>
           <div class="member-name">Jerwayne M. Pascua</div>
@@ -367,18 +353,18 @@ footer strong{color:rgba(255,255,255,.8)}
     <div class="org-row" style="gap:0"><div class="org-line-v"></div></div>
     <div class="org-line-h-wrap"><div class="org-line-h"></div></div>
     <div class="org-row">
-      <div class="org-node"><div class="org-line-v"></div><div class="member-card" data-bio="SK Secretary of Garit Norte. Keeps the official records and minutes of SK meetings." data-contact="garitnorte00@gmail.com" data-term="2023 – 2026"><img class="member-photo" src="images/members/Justine.jpg" alt="SK Secretary" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Justine Claire Daguro</div><div class="member-pos">SK Secretary</div></div></div>
-      <div class="org-node"><div class="org-line-v"></div><div class="member-card" data-bio="SK Treasurer of Garit Norte. Manages the SK funds and prepares the financial reports." data-contact="garitnorte00@gmail.com" data-term="2023 – 2026"><img class="member-photo" src="images/members/Kyle.png" alt="SK Treasurer" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Aldrin Kyle Pascua</div><div class="member-pos">SK Treasurer</div></div></div>
+      <div class="org-node"><div class="org-line-v"></div><div class="member-card" data-bio="Appointed as SK Secretary of Garit Norte. Keeps the official records and minutes of SK meetings." data-contact="dagurojustineclaire@gmail.com" data-term="2023 – 2028" data-fb="Justine Claire"><img class="member-photo" src="images/members/Justine.jpg" alt="SK Secretary" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Justine Claire Daguro</div><div class="member-pos">SK Secretary</div></div></div>
+      <div class="org-node"><div class="org-line-v"></div><div class="member-card" data-bio="Appointed as SK Treasurer of Garit Norte. Manages the SK funds and prepares the financial reports." data-contact="garitnorte00@gmail.com" data-term="2023 – 2028" data-fb="Aldrin Kyle Pascua"><img class="member-photo" src="images/members/Kyle.png" alt="SK Treasurer" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Aldrin Kyle Pascua</div><div class="member-pos">SK Treasurer</div></div></div>
     </div>
     <div class="org-row" style="gap:0"><div class="org-line-v-short"></div></div>
     <div class="org-line-h-wrap"><div class="org-line-h-wide"></div></div>
     <div class="org-row">
-      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Sports and Socio-Cultural Affairs. Organizes sports festivals and cultural activities." data-contact="garitnorte00@gmail.com" data-term="2023 – 2026"><img class="member-photo" src="images/members/Tiffany.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Tiffany Ellaine Jacinto</div><div class="member-pos">Committee on Sport &amp; Socio Cultural</div></div></div>
-      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Livelihood. Leads skills training and livelihood programs for out-of-school youth." data-contact="garitnorte00@gmail.com" data-term="2023 – 2026"><img class="member-photo" src="images/members/Trisha.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Trisha Mae Lorenzo</div><div class="member-pos">Committee on Livelihood</div></div></div>
-      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Health. Coordinates health missions and youth health awareness activities." data-contact="garitnorte00@gmail.com" data-term="2023 – 2026"><img class="member-photo" src="images/members/Ailla.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Ailla Jean Pascua</div><div class="member-pos">Committee on Health</div></div></div>
-      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Education. Runs the tutoring program and school supply distribution." data-contact="garitnorte00@gmail.com" data-term="2023 – 2026"><img class="member-photo" src="images/members/Jaymar.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Jhon-Jay-Mar Batag</div><div class="member-pos">Committee on Education</div></div></div>
-      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Peace and Order. Promotes safety and drug-prevention campaigns among the youth." data-contact="garitnorte00@gmail.com" data-term="2023 – 2026"><img class="member-photo" src="images/members/Januah.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Prince Januah Santiago</div><div class="member-pos">Committee on Peace &amp; Order</div></div></div>
-      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Environment. Leads clean-up drives, tree planting, and waste segregation." data-contact="garitnorte00@gmail.com" data-term="2023 – 2026"><img class="member-photo" src="images/members/Jerome.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Jerome Padrones</div><div class="member-pos">Committee on Environment</div></div></div>
+      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Sports and Socio-Cultural Affairs. Organizes sports festivals and cultural activities." data-contact="ellaineballad2626@gmail.com@gmail.com" data-term="2023 – 2028" data-fb="Tiffany Ellaine Jacinto" data-purok="Purok 4"><img class="member-photo" src="images/members/Tiffany.jpg" alt="Tiffany Ellaine Jacinto" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Tiffany Ellaine Jacinto</div><div class="member-pos">Committee on Sport &amp; Socio Cultural</div></div></div>
+      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Livelihood. Leads skills training and livelihood programs for out-of-school youth." data-contact="trishamaelorenzo@gmail.com" data-term="2023 – 2028" data-fb="Trisha Mae Lorenzo" data-purok="Purok 6"><img class="member-photo" src="images/members/Trisha.jpg" alt="Trisha Mae Lorenzo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Trisha Mae Lorenzo</div><div class="member-pos">Committee on Livelihood</div></div></div>
+      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Health. Coordinates health missions and youth health awareness activities." data-contact="	aillajeandpascua02@gmail.com" data-term="2023 – 2028" data-fb="Ailla Jean Pascua" data-purok="Purok 3"><img class="member-photo" src="images/members/Ailla.jpg" alt="Ailla Jean Pascua" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Ailla Jean Pascua</div><div class="member-pos">Committee on Health</div></div></div>
+      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Education. Runs the tutoring program and school supply distribution." data-contact="jaymar.batag@gmail.com" data-term="2023 – 2028" data-fb="Jhon-Jay-Mar Batag" data-purok="Purok 1"><img class="member-photo" src="images/members/Jaymar.jpg" alt="Jhon-Jay-Mar Batag" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Jhon-Jay-Mar Batag</div><div class="member-pos">Committee on Education</div></div></div>
+      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Peace and Order. Promotes safety and drug-prevention campaigns among the youth." data-contact="	januahs@gmail.com" data-term="2023 – 2028" data-fb="Prince Januah Santiago" data-purok="Purok 5"><img class="member-photo" src="images/members/Januah.jpg" alt="Prince Januah Santiago" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Prince Januah Santiago</div><div class="member-pos">Committee on Peace &amp; Order</div></div></div>
+      <div class="org-node"><div class="org-line-v-short"></div><div class="member-card" data-bio="SK Committee on Environment. Leads clean-up drives, tree planting, and waste segregation." data-contact="padronesjeromep.126002@gmail.com" data-term="2023 – 2028" data-fb="Jerome Padrones" data-purok="Purok 2"><img class="member-photo" src="images/members/Jerome.jpg" alt="Jerome Padrones" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="member-photo-fb" style="display:none"><i class="fa-solid fa-user"></i></div><div class="member-name">Jerome Padrones</div><div class="member-pos">Committee on Environment</div></div></div>
     </div>
   </div>
 </section>
@@ -390,28 +376,12 @@ footer strong{color:rgba(255,255,255,.8)}
     <p class="section-desc">A glimpse of our activities, events, and moments shared with the community.</p>
   </div>
   <div class="gal-carousel">
-    <div class="gal-track">
-      <div class="proj-card" onclick="openGalModal(0)"><div class="proj-thumb"><img src="images/gallery/gallery1/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Community Activity</div><div class="proj-desc">Youth volunteers during a barangay outreach program.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-      <div class="proj-card" onclick="openGalModal(1)"><div class="proj-thumb"><img src="images/gallery/gallery2/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Sports Festival 2024</div><div class="proj-desc">Highlights from the annual barangay sports competition.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-      <div class="proj-card" onclick="openGalModal(2)"><div class="proj-thumb"><img src="images/gallery/gallery3/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Brigada Eskwela 2024</div><div class="proj-desc">SK members and volunteers preparing classrooms.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-      <div class="proj-card" onclick="openGalModal(3)"><div class="proj-thumb"><img src="images/gallery/gallery4/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Health Mission</div><div class="proj-desc">Free medical and dental services for the community.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-      <div class="proj-card" onclick="openGalModal(4)"><div class="proj-thumb"><img src="images/gallery/gallery5/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Leadership Seminar</div><div class="proj-desc">Youth delegates during leadership and governance training.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-      <div class="proj-card" onclick="openGalModal(5)"><div class="proj-thumb"><img src="images/gallery/gallery6/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Environmental Drive</div><div class="proj-desc">Clean-up and tree planting activities in the barangay.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-      <div class="proj-card" onclick="openGalModal(6)"><div class="proj-thumb"><img src="images/gallery/gallery7/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">SK Assembly 2023</div><div class="proj-desc">Annual general assembly with the youth of Garit Norte.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2023</span><span class="proj-view">View <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-      <div class="proj-card" onclick="openGalModal(7)"><div class="proj-thumb"><img src="images/gallery/gallery8/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Christmas Program</div><div class="proj-desc">Holiday celebration and gift-giving for the community.</div><div class="proj-footer"><span class="proj-year"><i class="fa-regular fa-calendar"></i> 2024</span><span class="proj-view">View <i class="fa-solid fa-arrow-right"></i></span></div></div></div>
-    </div>
+    <button class="round-btn gal-arr prev" onclick="galScroll(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="round-btn gal-arr next" onclick="galScroll(1)"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="gal-track"></div>
   </div>
   <div class="gal-grid" id="galGrid" style="display:none">
-    <div class="card-grid">
-      <div class="proj-card" onclick="openGalModal(0)"><div class="proj-thumb"><img src="images/gallery/gallery1/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Community Activity</div><div class="proj-desc">Youth volunteers during a barangay outreach program.</div></div></div>
-      <div class="proj-card" onclick="openGalModal(1)"><div class="proj-thumb"><img src="images/gallery/gallery2/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Sports Festival 2024</div><div class="proj-desc">Highlights from the annual barangay sports competition.</div></div></div>
-      <div class="proj-card" onclick="openGalModal(2)"><div class="proj-thumb"><img src="images/gallery/gallery3/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Brigada Eskwela 2024</div><div class="proj-desc">SK members and volunteers preparing classrooms.</div></div></div>
-      <div class="proj-card" onclick="openGalModal(3)"><div class="proj-thumb"><img src="images/gallery/gallery4/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Health Mission</div><div class="proj-desc">Free medical and dental services for the community.</div></div></div>
-      <div class="proj-card" onclick="openGalModal(4)"><div class="proj-thumb"><img src="images/gallery/gallery5/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Leadership Seminar</div><div class="proj-desc">Youth delegates during leadership and governance training.</div></div></div>
-      <div class="proj-card" onclick="openGalModal(5)"><div class="proj-thumb"><img src="images/gallery/gallery6/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Environmental Drive</div><div class="proj-desc">Clean-up and tree planting activities in the barangay.</div></div></div>
-      <div class="proj-card" onclick="openGalModal(6)"><div class="proj-thumb"><img src="images/gallery/gallery7/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">SK Assembly 2023</div><div class="proj-desc">Annual general assembly with the youth of Garit Norte.</div></div></div>
-      <div class="proj-card" onclick="openGalModal(7)"><div class="proj-thumb"><img src="images/gallery/gallery8/cover.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid fa-image"></i></div></div><div class="proj-info"><div class="proj-title">Christmas Program</div><div class="proj-desc">Holiday celebration and gift-giving for the community.</div></div></div>
-    </div>
+    <div class="card-grid"></div>
   </div>
   <div class="load-more-wrap"><button class="btn-load" id="viewAllGal" onclick="toggleGalView()"><i class="fa-solid fa-table-cells"></i> View All</button></div>
 </section>
@@ -422,10 +392,10 @@ footer strong{color:rgba(255,255,255,.8)}
     <h2 class="section-title">Budget Reports</h2>
     <p class="section-desc">In line with our commitment to transparent governance, all budget documents are made available to the public. Click any document to view in full.</p>
     <div style="margin-top:2rem">
-      <div class="budget-year-label">Fiscal Year 2024</div>
+      <div class="budget-year-label">Fiscal Year 2026</div>
       <div class="budget-grid">
-        <div class="budget-card" onclick="openBudgetGallery(0)"><div class="budget-thumb"><img src="images/budget/abyip-2024-1.png" alt="ABYIP 2024" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2024</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
-        <div class="budget-card" onclick="openBudgetGallery(1)"><div class="budget-thumb"><img src="images/budget/subyip-2024.jpg" alt="SUBYIP 2024" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2024</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
+        <div class="budget-card" onclick="openBudgetGallery(0)"><div class="budget-thumb"><img src="images/budget/ABYIP_2026_1.png" alt="ABYIP 2026" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2026</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
+        <div class="budget-card" onclick="openBudgetGallery(1)"><div class="budget-thumb"><img src="images/budget/subyip_2026.png" alt="SUBYIP 2026" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2026</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
       </div>
       <div class="load-more-wrap" style="margin-top:0"><button class="btn-load" id="togglePrevBudget" onclick="togglePrevBudget()"><i class="fa-solid fa-clock-rotate-left"></i> Previous Budgets</button></div>
       <div id="prevBudget">
@@ -434,6 +404,13 @@ footer strong{color:rgba(255,255,255,.8)}
           <div class="budget-card" onclick="openBudgetGallery(2)"><div class="budget-thumb"><img src="images/budget/abyip-2023.jpg" alt="ABYIP 2023" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2023</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
           <div class="budget-card" onclick="openBudgetGallery(3)"><div class="budget-thumb"><img src="images/budget/subyip-2023.jpg" alt="SUBYIP 2023" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2023</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
         </div>
+
+      <div class="budget-year-label">Fiscal Year 2024</div>
+      <div class="budget-grid">
+        <div class="budget-card" onclick="openBudgetGallery(4)"><div class="budget-thumb"><img src="images/budget/abyip-2024-1.png" alt="ABYIP 2024" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2024</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
+        <div class="budget-card" onclick="openBudgetGallery(5)"><div class="budget-thumb"><img src="images/budget/subyip-2024.jpg" alt="SUBYIP 2024" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2024</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
+      </div>
+
       </div>
     </div>
   </div>
@@ -466,24 +443,6 @@ footer strong{color:rgba(255,255,255,.8)}
   <span id="footerYear"></span>
 </footer>
 
-<!-- PROJECT MODAL -->
-<div class="modal-overlay" id="projectModal" onclick="closeBg(event,'projectModal')">
-  <div class="modal-box">
-    <button class="modal-close" onclick="closeModal('projectModal')"><i class="fa-solid fa-xmark"></i></button>
-    <div class="modal-slideshow"><div id="pSlides"></div><button class="modal-arr prev" onclick="slide('p',-1)"><i class="fa-solid fa-chevron-left"></i></button><button class="modal-arr next" onclick="slide('p',1)"><i class="fa-solid fa-chevron-right"></i></button><div class="modal-dots" id="pDots"></div></div>
-    <div class="modal-info"><div class="modal-title" id="pTitle"></div><div class="modal-body" id="pBody"></div></div>
-  </div>
-</div>
-
-<!-- GALLERY MODAL -->
-<div class="modal-overlay" id="galleryModal" onclick="closeBg(event,'galleryModal')">
-  <div class="modal-box">
-    <button class="modal-close" onclick="closeModal('galleryModal')"><i class="fa-solid fa-xmark"></i></button>
-    <div class="modal-slideshow"><div id="gSlides"></div><button class="modal-arr prev" onclick="slide('g',-1)"><i class="fa-solid fa-chevron-left"></i></button><button class="modal-arr next" onclick="slide('g',1)"><i class="fa-solid fa-chevron-right"></i></button><div class="modal-dots" id="gDots"></div></div>
-    <div class="modal-info"><div class="modal-title" id="gTitle"></div><div class="modal-body" id="gBody"></div></div>
-  </div>
-</div>
-
 <!-- MEMBER MODAL -->
 <div class="modal-overlay" id="memberModal" onclick="closeBg(event,'memberModal')">
   <div class="modal-box" style="max-width:min(96vw,480px)">
@@ -498,136 +457,205 @@ footer strong{color:rgba(255,255,255,.8)}
 
 <!-- BUDGET MODAL -->
 <div class="modal-overlay" id="budgetModal" onclick="closeBg(event,'budgetModal')">
-  <div class="modal-box budget-box" style="max-width:min(96vw,1200px)">
+  <div class="modal-box budget-box">
     <button class="modal-close" onclick="closeModal('budgetModal')"><i class="fa-solid fa-xmark"></i></button>
     <button class="modal-fs" id="bFsBtn" onclick="toggleBudgetFullscreen()"><i class="fa-solid fa-expand"></i></button>
-    <div class="modal-slideshow bSlideshow" style="aspect-ratio:auto;height:72svh;flex:1 1 auto"><div id="bSlides"></div><button class="modal-arr prev" onclick="slide('b',-1)"><i class="fa-solid fa-chevron-left"></i></button><button class="modal-arr next" onclick="slide('b',1)"><i class="fa-solid fa-chevron-right"></i></button><div class="modal-dots" id="bDots"></div></div>
+    <div class="modal-slideshow bSlideshow"><div id="bSlides"></div><button class="modal-arr prev" onclick="slide('b',-1)"><i class="fa-solid fa-chevron-left"></i></button><button class="modal-arr next" onclick="slide('b',1)"><i class="fa-solid fa-chevron-right"></i></button><div class="modal-dots" id="bDots"></div></div>
     <div class="modal-info"><div class="modal-title" id="bTitle"></div><div class="modal-body" id="bBody"></div></div>
   </div>
 </div>
 
+<!-- ALBUM MODAL (photo grid) -->
+<div class="modal-overlay" id="albumModal" onclick="closeBg(event,'albumModal')">
+  <div class="modal-box album-box">
+    <button class="modal-close" onclick="closeModal('albumModal')"><i class="fa-solid fa-xmark"></i></button>
+    <div class="album-scroll">
+      <div class="album-head">
+        <div class="modal-title" id="albTitle"></div>
+        <div class="modal-body" id="albBody"></div>
+      </div>
+      <div class="album-grid" id="albGrid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ZOOM VIEWER -->
+<div class="zoom-overlay" id="zoomModal" onclick="if(event.target===this)closeZoom()">
+  <button class="round-btn zoom-close" onclick="closeZoom()"><i class="fa-solid fa-xmark"></i></button>
+  <button class="round-btn zoom-prev" onclick="zoomStep(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+  <img id="zoomImg" src="" alt="">
+  <button class="round-btn zoom-next" onclick="zoomStep(1)"><i class="fa-solid fa-chevron-right"></i></button>
+  <div class="zoom-count" id="zoomCount"></div>
+</div>
+
 <script>
-const projects=[
-  {title:'SKeer Fest',desc:'Halloween party for the community.',folder:'𝗦𝗞𝗲𝗲𝗿-𝗙𝗲𝘀𝘁',count:22},
-  {title:'SKanunsyo',
-  desc:'Ayan na Narinig niyo na ba, mga ka-barangay. Ang ating SKanunsyo ay opisyal nang gumana at matagumpay nang nagamit sa unang pagkakataon. Dahil sa SKanunsyo, mas mabilis at mas malinaw nang makararating sa bawat tahanan ang mahahalagang anunsyo at impormasyon ng ating barangay.Kaya naman, abangan ang mga susunod na paalala, programa, at mga kaganapan—dahil sa bawat 𝗪𝗮𝗻𝗴! 𝗪𝗮𝗻𝗴! 𝗪𝗮𝗻𝗴!, siguradong may mahalagang balitang hatid para sa ating lahat!',
-  folder:'Trumpet',count:5},
-  {title:'Basura Mo, Sagot Ko',desc:'Community-wide waste collection and segregation program.',folder:'basura-mo',count:5},
-  {title:'Youth Leadership Summit',desc:'A one-day seminar equipping youth leaders with governance skills and civic awareness.',folder:'youth-summit',count:5},
-  {title:'Barangay Sports Festival',desc:'Annual sports event featuring basketball, volleyball, and track events.',folder:'sports-fest',count:5},
-  {title:'Livelihood Training Program',desc:'Skills training for out-of-school youth covering food processing, handicrafts, and entrepreneurship.',folder:'livelihood',count:5},
-  {title:'Tree Planting Activity',desc:'Reforestation drive planting native tree species in vacant lots and creek areas.',folder:'tree-planting',count:5},
-  {title:'Libreng Tutoring Program',desc:'Free academic tutoring for elementary and high school students.',folder:'tutoring',count:5},
-  {title:'Anti-Rabies Vaccination Drive',desc:'Free anti-rabies vaccination for pets and animals in the barangay.',folder:'Anti-Rabies Vaccination Drive',count:5},
-  {title:'Cleaning Materials Distribution',desc:'Distribution of cleaning materials to households in the barangay.',folder:'Cleaning Materials',count:5},
-  {title:'Distribution of School Supplies',desc:'Free school supplies given to indigent students in the barangay.',folder:'Distribution of School Supplies',count:5},
-  {title:'KK Assembly',desc:'Katipunan ng Kabataan general assembly for youth participation in governance.',folder:'kk assembly',count:5},
-  {title:'Most Accomplished SK',desc:'Recognition as one of the most accomplished SK chapters in the municipality.',folder:'MostAccomplishedSK',count:5},
-  {title:'National Learning Camp',desc:'Youth learning camp fostering academic excellence and leadership skills.',folder:'National Learning Camp',count:5},
-  {title:'Pabasa',desc:'Traditional Pabasa ng Pasyon during Holy Week in partnership with the community.',folder:'Pabasa',count:5},
-  {title:'SK Fest Celebration 2024',desc:'Annual SK anniversary celebration featuring performances and community activities.',folder:'SK Fest Celebration 2024',count:5},
-  {title:'SK Fest Celebration 2025',desc:'Annual SK anniversary celebration featuring performances and community activities.',folder:'SK Fest Celebration 2025',count:5},
-  {title:'SK Tentastic',desc:'Talent showcase featuring youth performers from Garit Norte.',folder:'SK Tentastic',count:5},
-  {title:'SKamera',desc:'Youth photography and media literacy program for Garit Norte youth.',folder:'SKamera',count:5},
-  {title:'SKaratula',desc:'Theater arts and street play program showcasing youth talent and creativity.',folder:'SKaratula',count:5},
-];
-const gallery=[
-  {title:'Community Activity',desc:'Youth volunteers during a barangay outreach program.',folder:'gallery1',count:5},
-  {title:'Sports Festival 2024',desc:'Highlights from the annual barangay sports competition.',folder:'gallery2',count:5},
-  {title:'Brigada Eskwela 2024',desc:'SK members and volunteers preparing classrooms for the new school year.',folder:'gallery3',count:5},
-  {title:'Health Mission',desc:'Free medical and dental services for the community.',folder:'gallery4',count:5},
-  {title:'Leadership Seminar',desc:'Youth delegates during the leadership and governance training.',folder:'gallery5',count:5},
-  {title:'Environmental Drive',desc:'Clean-up and tree planting activities in the barangay.',folder:'gallery6',count:5},
-  {title:'SK Assembly 2023',desc:'Annual general assembly with the youth of Garit Norte.',folder:'gallery7',count:5},
-  {title:'Christmas Program',desc:"Holiday celebration and gift-giving for the community's children.",folder:'gallery8',count:5},
-];
+/* ===== Data (filled from albums.php) ===== */
+let projects=[], gallery=[];
 const budgets=[
+  {title:'ABYIP 2026',desc:'Annual Barangay/SK Youth Investment Program — Fiscal Year 2026',files:['images/budget/ABYIP_2026_1.png','images/budget/ABYIP_2026_2.png']},
+  {title:'SUBYIP 2026',desc:'Supplemental Barangay/SK Youth Investment Program — Fiscal Year 2026',files:['images/budget/subyip_2026.png']},
   {title:'ABYIP 2024',desc:'Annual Barangay/SK Youth Investment Program — Fiscal Year 2024',files:['images/budget/abyip-2024-1.png','images/budget/abyip-2024-2.png']},
   {title:'SUBYIP 2024',desc:'Supplemental Barangay/SK Youth Investment Program — Fiscal Year 2024',files:['images/budget/subyip-2024.jpg']},
   {title:'ABYIP 2023',desc:'Annual Barangay/SK Youth Investment Program — Fiscal Year 2023',files:['images/budget/abyip-2023.jpg']},
   {title:'SUBYIP 2023',desc:'Supplemental Barangay/SK Youth Investment Program — Fiscal Year 2023',files:['images/budget/subyip-2023.jpg']},
 ];
 
-const ms={p:{cur:0,total:5,timer:null},g:{cur:0,total:5,timer:null},b:{cur:0,total:1,timer:null}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-function buildSlides(px,type,folder,count){
-  const c=document.getElementById(px+'Slides');
-  c.innerHTML='';
-  for(let i=0;i<count;i++){
-    const src=type==='proj'?`images/projects/${folder}/photo${i+1}.jpg`:`images/gallery/${folder}/photo${i+1}.jpg`;
-    const d=document.createElement('div');
-    d.className='modal-slide'+(i===0?' active':'');
-    d.innerHTML=`<img src="${src}" alt="Photo ${i+1}" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<div class=\\'modal-slide-fb\\'><i class=\\'fa-solid fa-image\\'></i></div>')"/>`;
-    c.appendChild(d);
-  }
+/* ===== Build album cards ===== */
+function cardHTML(item,type,idx,hidden){
+  const base=type==='p'?'images/projects/':'images/gallery/';
+  const src=base+encodeURIComponent(item.folder)+'/cover.jpg';
+  const icon=type==='p'?'fa-folder-open':'fa-image';
+  const click=type==='p'?`openProjModal(${idx})`:`openGalModal(${idx})`;
+  const tag=(type==='p'&&item.tag)?`<span class="proj-tag">${esc(item.tag)}</span>`:'';
+  const year=item.year?`<span class="proj-year"><i class="fa-regular fa-calendar"></i> ${esc(item.year)}</span>`:'<span></span>';
+  const view=type==='p'?'View Photos':'View';
+    const fb=(type==='p'&&item.fb)?`<a class="fb-link fb-icon" href="${esc(item.fb)}" target="_blank" rel="noopener noreferrer" title="Facebook Post" aria-label="Facebook Post" onclick="event.stopPropagation()"><i class="fa-brands fa-facebook"></i></a>`:'';
+    return `<div class="proj-card${hidden?' hidden':''}" onclick="${click}"><div class="proj-thumb"><img src="${src}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid ${icon}"></i></div></div><div class="proj-info">${tag}<div class="proj-title">${esc(item.title)}</div><div class="proj-desc">${esc(item.desc)}</div><div class="proj-footer">${year}<span class="proj-view">${view} <i class="fa-solid fa-arrow-right"></i></span></div></div>${fb}</div>`;
 }
+
+async function loadAlbums(){
+  try{
+    const r=await fetch('albums.php',{cache:'no-store'});
+    const data=await r.json();
+    projects=data.projects||[];
+    gallery=data.gallery||[];
+  }catch(e){
+    console.error('Could not load albums:',e);
+  }
+  document.getElementById('projectGrid').innerHTML=projects.map((p,i)=>cardHTML(p,'p',i,i>=4)).join('');
+  document.querySelector('#galGrid .card-grid').innerHTML=gallery.map((g,i)=>cardHTML(g,'g',i,false)).join('');
+  document.querySelector('.gal-track').innerHTML=gallery.map((g,i)=>cardHTML(g,'g',i,false)).join('');
+  startGalleryAuto();
+}
+
+/* ===== Album viewer (grid, then zoom) ===== */
+let album={photos:[],cur:0};
+function openAlbum(type,idx){
+  const item=(type==='p'?projects:gallery)[idx];
+  if(!item)return;
+  const base=type==='p'?`images/projects/${encodeURIComponent(item.folder)}/`:`images/gallery/${encodeURIComponent(item.folder)}/`;
+  album.photos=Array.from({length:item.count},(_,i)=>`${base}photo${i+1}.jpg`);
+  document.getElementById('albTitle').textContent=item.title;
+  document.getElementById('albBody').textContent=item.desc;
+  const grid=document.getElementById('albGrid');
+  grid.innerHTML='';
+  album.photos.forEach((src,i)=>{
+    const b=document.createElement('button');
+    b.innerHTML=`<img src="${src}" alt="Photo ${i+1}" loading="lazy" onerror="this.parentElement.style.display='none'">`;
+    b.onclick=()=>openZoom(i);
+    grid.appendChild(b);
+  });
+  document.getElementById('albumModal').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+function openProjModal(idx){openAlbum('p',idx);}
+function openGalModal(idx){openAlbum('g',idx);}
+
+function openZoom(i){
+  album.cur=i;
+  showZoom();
+  document.getElementById('zoomModal').classList.add('active');
+}
+function showZoom(){
+  document.getElementById('zoomImg').src=album.photos[album.cur];
+  document.getElementById('zoomCount').textContent=(album.cur+1)+' / '+album.photos.length;
+}
+function zoomStep(d){
+  album.cur=(album.cur+d+album.photos.length)%album.photos.length;
+  showZoom();
+}
+function closeZoom(){document.getElementById('zoomModal').classList.remove('active');}
+
+/* ===== Gallery arrows ===== */
+function galScroll(d){
+  document.querySelector('.gal-track').scrollBy({left:d*316,behavior:'smooth'});
+}
+
+/* ===== Gallery smooth continuous auto-slideshow ===== */
+let galAutoStarted=false;
+function startGalleryAuto(){
+  const t=document.querySelector('.gal-track');
+  if(!t||!t.children.length||galAutoStarted)return;
+  galAutoStarted=true;
+  [...t.children].forEach(c=>t.appendChild(c.cloneNode(true)));
+  let paused=false, pos=0;
+  const SPEED=0.5;
+  const area=t.parentElement;
+  area.addEventListener('mouseenter',()=>paused=true);
+  area.addEventListener('mouseleave',()=>{paused=false;pos=t.scrollLeft;});
+  area.addEventListener('touchstart',()=>paused=true,{passive:true});
+  area.addEventListener('touchend',()=>setTimeout(()=>{paused=false;pos=t.scrollLeft;},2000));
+  (function step(){
+    if(!paused){
+      pos+=SPEED;
+      const half=t.scrollWidth/2;
+      if(half>0&&pos>=half) pos-=half;
+      t.scrollLeft=pos;
+    }
+    requestAnimationFrame(step);
+  })();
+}
+
+/* ===== Budget viewer ===== */
+const ms={b:{cur:0,total:1}};
 function buildBudgetSlides(files){
   const c=document.getElementById('bSlides');
   c.innerHTML='';
   files.forEach((src,i)=>{
     const d=document.createElement('div');
     d.className='modal-slide'+(i===0?' active':'');
-    d.innerHTML=`<img src="${src}" alt="Page ${i+1}" style="width:100%;height:100%;object-fit:contain" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<div class=\\'modal-slide-fb\\'><i class=\\'fa-solid fa-file-invoice-dollar\\'></i></div>')"/>`;
+    d.innerHTML=`<img src="${src}" alt="Page ${i+1}" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<div class=\\'modal-slide-fb\\'><i class=\\'fa-solid fa-file-invoice-dollar\\'></i></div>')"/>`;
     c.appendChild(d);
   });
 }
-function buildDots(px,n){
-  const el=document.getElementById(px+'Dots');
+function buildDots(n){
+  const el=document.getElementById('bDots');
   el.innerHTML='';
   for(let i=0;i<n;i++){
     const d=document.createElement('div');
     d.className='modal-dot'+(i===0?' active':'');
-    d.onclick=()=>goTo(px,i);
+    d.onclick=()=>goTo(i);
     el.appendChild(d);
   }
 }
-function updDots(px,i){document.querySelectorAll('#'+px+'Dots .modal-dot').forEach((d,j)=>d.classList.toggle('active',j===i));}
-function goTo(px,i){
-  const s=ms[px];
-  const slides=document.querySelectorAll('#'+px+'Slides .modal-slide');
+function goTo(i){
+  const s=ms.b;
+  const slides=document.querySelectorAll('#bSlides .modal-slide');
   if(!slides.length)return;
   slides[s.cur].classList.remove('active');
   s.cur=(i+s.total)%s.total;
   slides[s.cur].classList.add('active');
-  updDots(px,s.cur);
+  document.querySelectorAll('#bDots .modal-dot').forEach((d,j)=>d.classList.toggle('active',j===s.cur));
 }
-function slide(px,d){if(px!=='b')clearInterval(ms[px].timer);goTo(px,ms[px].cur+d);if(px!=='b')startAuto(px);}
-function startAuto(px){if(px==='b')return;clearInterval(ms[px].timer);ms[px].timer=setInterval(()=>goTo(px,ms[px].cur+1),3500);}
-function stopAuto(px){clearInterval(ms[px].timer);}
-
-function openProjModal(idx){
-  const p=projects[idx];
-  document.getElementById('pTitle').textContent=p.title;
-  document.getElementById('pBody').textContent=p.desc;
-  buildSlides('p','proj',p.folder,p.count);
-  ms.p.cur=0;ms.p.total=p.count;
-  buildDots('p',p.count);
-  document.getElementById('projectModal').classList.add('active');
-  document.body.style.overflow='hidden';
-  startAuto('p');
-}
-function openGalModal(idx){
-  const g=gallery[idx];
-  document.getElementById('gTitle').textContent=g.title;
-  document.getElementById('gBody').textContent=g.desc;
-  buildSlides('g','gal',g.folder,g.count);
-  ms.g.cur=0;ms.g.total=g.count;
-  buildDots('g',g.count);
-  document.getElementById('galleryModal').classList.add('active');
-  document.body.style.overflow='hidden';
-  startAuto('g');
-}
+function slide(px,d){goTo(ms.b.cur+d);}
 function openBudgetGallery(idx){
-  stopAuto('b');
   const b=budgets[idx];
   document.getElementById('bTitle').textContent=b.title;
   document.getElementById('bBody').textContent=b.desc;
   buildBudgetSlides(b.files);
   ms.b.cur=0;ms.b.total=b.files.length;
-  buildDots('b',b.files.length);
+  buildDots(b.files.length);
   document.getElementById('budgetModal').classList.add('active');
   document.body.style.overflow='hidden';
 }
+function toggleBudgetFullscreen(){
+  const box=document.querySelector('#budgetModal .modal-box');
+  if(!document.fullscreenElement){box.requestFullscreen().catch(()=>{});}else{document.exitFullscreen();}
+}
+document.addEventListener('fullscreenchange',()=>{
+  const icon=document.querySelector('#bFsBtn i');
+  if(icon)icon.className=document.fullscreenElement?'fa-solid fa-compress':'fa-solid fa-expand';
+});
+function togglePrevBudget(){
+  const box=document.getElementById('prevBudget');
+  const btn=document.getElementById('togglePrevBudget');
+  const showing=box.classList.toggle('open');
+  btn.innerHTML=showing?'<i class="fa-solid fa-chevron-up"></i> Hide Previous Budgets':'<i class="fa-solid fa-clock-rotate-left"></i> Previous Budgets';
+}
+
+/* ===== Members ===== */
 function openMemberModal(card){
   const img=card.querySelector('.member-photo');
   const src=img?img.getAttribute('src'):'';
@@ -639,29 +667,19 @@ function openMemberModal(card){
   document.getElementById('mPos').textContent=card.querySelector('.member-pos').textContent;
   document.getElementById('mBio').textContent=card.dataset.bio||'';
   document.getElementById('mExtra').innerHTML=
-    (card.dataset.term?`<div><strong>Term:</strong> ${card.dataset.term}</div>`:'')+
-    (card.dataset.contact?`<div><strong>Contact:</strong> ${card.dataset.contact}</div>`:'')+
-    (card.dataset.fb?`<div><strong>Facebook:</strong> ${card.dataset.fb}</div>`:'')+
-    (card.dataset.purok?`<div><strong>Purok:</strong> ${card.dataset.purok}</div>`:'');
+    (card.dataset.term?`<div><strong>Term:</strong> ${esc(card.dataset.term)}</div>`:'')+
+    (card.dataset.contact?`<div><strong>Contact:</strong> ${esc(card.dataset.contact)}</div>`:'')+
+    (card.dataset.fb?`<div><strong>Facebook:</strong> ${esc(card.dataset.fb)}</div>`:'')+
+    (card.dataset.purok?`<div><strong>Purok:</strong> ${esc(card.dataset.purok)}</div>`:'');
   document.getElementById('memberModal').classList.add('active');
   document.body.style.overflow='hidden';
 }
 document.querySelectorAll('.member-card').forEach(card=>{card.addEventListener('click',()=>openMemberModal(card));});
 
-function toggleBudgetFullscreen(){
-  const box=document.querySelector('#budgetModal .modal-box');
-  if(!document.fullscreenElement){box.requestFullscreen().catch(()=>{});}else{document.exitFullscreen();}
-}
-document.addEventListener('fullscreenchange',()=>{
-  const icon=document.querySelector('#bFsBtn i');
-  if(icon)icon.className=document.fullscreenElement?'fa-solid fa-compress':'fa-solid fa-expand';
-});
+/* ===== Shared helpers ===== */
 function closeModal(id){
   document.getElementById(id).classList.remove('active');
   document.body.style.overflow='';
-  if(id==='projectModal')stopAuto('p');
-  if(id==='galleryModal')stopAuto('g');
-  if(id==='budgetModal')stopAuto('b');
 }
 function closeBg(e,id){if(e.target===document.getElementById(id))closeModal(id);}
 
@@ -672,19 +690,11 @@ function loadMore(gridId,btnId){
   btn.onclick=()=>showLess(gridId,btnId);
 }
 function showLess(gridId,btnId){
-  const cards=document.querySelectorAll('#'+gridId+' .proj-card');
-  cards.forEach((c,i)=>{if(i>=4)c.classList.add('hidden');});
+  document.querySelectorAll('#'+gridId+' .proj-card').forEach((c,i)=>{if(i>=4)c.classList.add('hidden');});
   const btn=document.getElementById(btnId);
   btn.innerHTML='<i class="fa-solid fa-plus"></i> Load More Projects';
   btn.onclick=()=>loadMore(gridId,btnId);
   document.getElementById(gridId).scrollIntoView({behavior:'smooth'});
-}
-
-function togglePrevBudget(){
-  const box=document.getElementById('prevBudget');
-  const btn=document.getElementById('togglePrevBudget');
-  const showing=box.classList.toggle('open');
-  btn.innerHTML=showing?'<i class="fa-solid fa-chevron-up"></i> Hide Previous Budgets':'<i class="fa-solid fa-clock-rotate-left"></i> Previous Budgets';
 }
 function toggleGalView(){
   const grid=document.getElementById('galGrid');
@@ -704,37 +714,18 @@ document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',(
   document.getElementById('hamburger').classList.remove('open');
   document.getElementById('navLinks').classList.remove('open');
 }));
-document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'){['projectModal','galleryModal','budgetModal','memberModal'].forEach(closeModal);}
-  if(e.key==='ArrowLeft'){
-    if(document.getElementById('projectModal').classList.contains('active'))slide('p',-1);
-    if(document.getElementById('galleryModal').classList.contains('active'))slide('g',-1);
-    if(document.getElementById('budgetModal').classList.contains('active'))slide('b',-1);
-  }
-  if(e.key==='ArrowRight'){
-    if(document.getElementById('projectModal').classList.contains('active'))slide('p',1);
-    if(document.getElementById('galleryModal').classList.contains('active'))slide('g',1);
-    if(document.getElementById('budgetModal').classList.contains('active'))slide('b',1);
-  }
-});
 
-/* Touch swipe support for modals */
-let touchStartX=0;
-document.querySelectorAll('.modal-slideshow').forEach(el=>{
-  el.addEventListener('touchstart',e=>{touchStartX=e.touches[0].clientX;},{passive:true});
-  el.addEventListener('touchend',e=>{
-    const diff=touchStartX-e.changedTouches[0].clientX;
-    if(Math.abs(diff)<30)return;
-    const pActive=document.getElementById('projectModal').classList.contains('active');
-    const gActive=document.getElementById('galleryModal').classList.contains('active');
-    const bActive=document.getElementById('budgetModal').classList.contains('active');
-    if(diff>0){if(pActive)slide('p',1);if(gActive)slide('g',1);if(bActive)slide('b',1);}
-    else{if(pActive)slide('p',-1);if(gActive)slide('g',-1);if(bActive)slide('b',-1);}
-  },{passive:true});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    if(document.getElementById('zoomModal').classList.contains('active')){closeZoom();return;}
+    ['budgetModal','memberModal','albumModal'].forEach(closeModal);
+  }
+  if(!document.getElementById('zoomModal').classList.contains('active'))return;
+  if(e.key==='ArrowLeft')zoomStep(-1);
+  if(e.key==='ArrowRight')zoomStep(1);
 });
 
 document.getElementById('footerYear').textContent='© '+new Date().getFullYear()+' Sangguniang Kabataan ng Garit Norte. All rights reserved.';
-document.querySelectorAll('.gal-track').forEach(t=>{[...t.children].forEach(c=>t.appendChild(c.cloneNode(true)));});
 document.getElementById('contactForm').addEventListener('submit',async function(e){
   e.preventDefault();
   const status=document.getElementById('formStatus');
@@ -745,6 +736,8 @@ document.getElementById('contactForm').addEventListener('submit',async function(
     if(res.ok)this.reset();
   }catch(err){status.textContent='Network error. Please try again.';}
 });
+
+loadAlbums();
 </script>
 
 <script>
