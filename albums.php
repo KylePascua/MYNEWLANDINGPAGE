@@ -21,6 +21,8 @@ function scanAlbums($dir, $type, $meta) {
             'order'  => $m['order'] ?? 999,
             'count'  => count(glob("$dir/$f/photo*.jpg")),
             'fb'     => $m['fb'] ?? '',
+            'from'   => $m['from'] ?? '',
+            'amount' => $m['amount'] ?? '',
         ];
     }
     usort($out, fn($a, $b) => [$a['order'], strcasecmp($a['folder'], $b['folder'])]

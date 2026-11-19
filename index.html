@@ -267,6 +267,11 @@ footer strong{color:rgba(255,255,255,.8)}
 .proj-info{flex:1}
 .fb-icon{align-self:flex-end;margin:0 1rem 1rem 0}
 
+
+.proj-budget{display:inline-block;font-size:.78rem;color:var(--green-darker);background:var(--green-light);padding:.35rem .6rem;border-radius:6px;margin-top:.6rem}
+.proj-titlerow{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin-bottom:.35rem}
+.proj-titlerow .proj-title{margin-bottom:0}
+.proj-titlerow .proj-budget{margin-top:0;white-space:nowrap;font-size:.72rem;padding:.25rem .5rem}
 </style>
 </head>
 <body>
@@ -511,8 +516,9 @@ function cardHTML(item,type,idx,hidden){
   const tag=(type==='p'&&item.tag)?`<span class="proj-tag">${esc(item.tag)}</span>`:'';
   const year=item.year?`<span class="proj-year"><i class="fa-regular fa-calendar"></i> ${esc(item.year)}</span>`:'<span></span>';
   const view=type==='p'?'View Photos':'View';
-    const fb=(type==='p'&&item.fb)?`<a class="fb-link fb-icon" href="${esc(item.fb)}" target="_blank" rel="noopener noreferrer" title="Facebook Post" aria-label="Facebook Post" onclick="event.stopPropagation()"><i class="fa-brands fa-facebook"></i></a>`:'';
-    return `<div class="proj-card${hidden?' hidden':''}" onclick="${click}"><div class="proj-thumb"><img src="${src}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid ${icon}"></i></div></div><div class="proj-info">${tag}<div class="proj-title">${esc(item.title)}</div><div class="proj-desc">${esc(item.desc)}</div><div class="proj-footer">${year}<span class="proj-view">${view} <i class="fa-solid fa-arrow-right"></i></span></div></div>${fb}</div>`;
+  const budget=(type==='p'&&item.from)?`<div class="proj-budget"><i class="fa-solid fa-coins"></i> Budget from <strong>${esc(item.from)}</strong>${item.amount?` · ₱${esc(item.amount)}`:''}</div>`:'';
+  const fb=(type==='p'&&item.fb)?`<a class="fb-link fb-icon" href="${esc(item.fb)}" target="_blank" rel="noopener noreferrer" title="Facebook Post" aria-label="Facebook Post" onclick="event.stopPropagation()"><i class="fa-brands fa-facebook"></i></a>`:'';
+  return `<div class="proj-card${hidden?' hidden':''}" onclick="${click}"><div class="proj-thumb"><img src="${src}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid ${icon}"></i></div></div><div class="proj-info">${tag}<div class="proj-title">${esc(item.title)}</div><div class="proj-desc">${esc(item.desc)}</div>${budget}<div class="proj-footer">${year}<span class="proj-view">${view} <i class="fa-solid fa-arrow-right"></i></span></div></div>${fb}</div>`;
 }
 
 async function loadAlbums(){
