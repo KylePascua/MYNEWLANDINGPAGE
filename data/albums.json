@@ -1,15 +1,14 @@
 {
   "projects": {
-    "Trumpet": {"title":"SKanunsyo","desc":"𝘼 𝙙𝙚𝙡𝙖𝙮 𝙞𝙨 𝙣𝙤𝙩 𝙖 𝙙𝙚𝙣𝙞𝙖𝙡; 𝙞𝙩 𝙞𝙨 𝙖 𝙧𝙚𝙙𝙞𝙧𝙚𝙘𝙩𝙞𝙤𝙣 𝙩𝙤𝙬𝙖𝙧𝙙 𝙨𝙤𝙢𝙚𝙩𝙝𝙞𝙣𝙜 𝙗𝙚𝙩𝙩𝙚𝙧. ✨Hindi man naisakatuparan ang mga programang inihanda ng Sangguniang Kabataan para sa selebrasyon ng ating taunang fiesta noong nakaraang Abril, hindi naman napunta sa wala ang nakalaang pondo para rito.","tag":"Social Welfare","year":"August 4 2026","order":1,"fb":"https://www.facebook.com/share/p/1EpSAhUjhT/",    "from":"ABYIP",
-    "Amount":"10,000"},
+    "Trumpet": {"title":"SKanunsyo","desc":"𝘼 𝙙𝙚𝙡𝙖𝙮 𝙞𝙨 𝙣𝙤𝙩 𝙖 𝙙𝙚𝙣𝙞𝙖𝙡; 𝙞𝙩 𝙞𝙨 𝙖 𝙧𝙚𝙙𝙞𝙧𝙚𝙘𝙩𝙞𝙤𝙣 𝙩𝙤𝙬𝙖𝙧𝙙 𝙨𝙤𝙢𝙚𝙩𝙝𝙞𝙣𝙜 𝙗𝙚𝙩𝙩𝙚𝙧. ✨Hindi man naisakatuparan ang mga programang inihanda ng Sangguniang Kabataan para sa selebrasyon ng ating taunang fiesta noong nakaraang Abril, hindi naman napunta sa wala ang nakalaang pondo para rito.","tag":"Peace-Building & Security","year":"August 4 2026","order":1,"fb":"https://www.facebook.com/share/p/1EpSAhUjhT/","from":"SUBYIP","amount":"89,990.00"},
     
     "School-Supplies": {"title":"School Supplies 2026",
     "desc":"Sa ikatlong pagkakataon, muli na namang nakapagbahagi ng school supplies ang Sangguniang Kabataan ng Garit Norte para sa ating mga mag-aaral mula Grade 7 hanggang 4th Year College",
     "tag":"Education","year":"June 08 2026","order":2, "fb":"https://www.facebook.com/share/p/1B6qveUhbo/","from":"ABYIP",
-    "amount":"10,000"},
+    "amount":"45,000"},
 
-    "SKamera Phase 3": {"title":"SKamera Phase 3","desc":"Hindi lang Phase 1, hindi lang Phase 2 kundi umabot na tayo sa Phase 3!🎥SKamera na hindi lang simpleng proyekto kung hindi patunay na kapag SK ang gumalaw ramdam agad ang resulta!","tag":"Culture","year":"April 13 2026","order":4, "fb":"https://www.facebook.com/share/p/18rBHKf1jZ/",    "from":"ABYIP",
-    "amount":"10,000"},
+    "SKamera Phase 3": {"title":"SKamera Phase 3","desc":"Hindi lang Phase 1, hindi lang Phase 2 kundi umabot na tayo sa Phase 3!🎥SKamera na hindi lang simpleng proyekto kung hindi patunay na kapag SK ang gumalaw ramdam agad ang resulta!","tag":"Peace-Building & Security","year":"April 13 2026","order":4, "fb":"https://www.facebook.com/share/p/18rBHKf1jZ/",    "from":"ABYIP",
+    "amount":"50,000"},
 
     "Budget":
     {"title":"SKamera",
@@ -55,7 +54,71 @@
     "desc":"Sama-sama para sa Kabataan! Muli na namang nagtipon-tipon ang Kabataang Garit Norte para sa isang pagpupulong (𝗞𝗞 𝗔𝘀𝘀𝗲𝗺𝗯𝗹𝘆) kung saan, tinalakay ni 𝗦𝗞 𝗖𝗵𝗮𝗶𝗿𝗺𝗮𝗻 𝗝𝗲𝗿𝘄𝗮𝘆𝗻𝗲 𝗠. 𝗣𝗮𝘀𝗰𝘂𝗮 ang tungkol sa mga gawaing kadalasang nangyayari lamang sa loob ng opisina ng SK.",
     "tag":"Culture", "year":"June 12 2025",
     "order":8,
-    "fb":"https://www.facebook.com/share/p/1KFkQhALk1/"}
+    "fb":"https://www.facebook.com/share/p/1KFkQhALk1/"}, 
+
+    "SKamera Phase 1":
+    {"title":"SKamera Phase 1",  "from":"ABYIP", "amount":"10,000",
+    "desc":"𝐏𝐀𝐆𝐏𝐀𝐏𝐀𝐓𝐈𝐁𝐀𝐘 𝐒𝐀 𝐒𝐄𝐆𝐔𝐑𝐈𝐃𝐀𝐃, 𝐂𝐂𝐓𝐕 𝐒𝐀 𝐊𝐎𝐌𝐔𝐍𝐈𝐃𝐀𝐃 𝐀𝐍𝐆 𝐊𝐀𝐓𝐀𝐏𝐀𝐓.",
+    "tag":"Culture", "year":"Novermber 10 2024",
+    "order":9,
+    "fb":"https://www.facebook.com/share/p/1APNrV6p8Y/"},
+
+    "School-Supplies-2024":
+    {"title":"School Supplies 2024",  "from":"ABYIP", "amount":"10,000",
+    "desc":"𝙴𝙳𝚄-𝙰𝙺𝚂𝚈𝙾𝙽: 𝙱𝙰𝙻𝙸𝙺 𝙴(𝚂𝙺)𝚆𝙴𝙻𝙰 𝚂𝙲𝙷𝙾𝙾𝙻 𝚂𝚄𝙿𝙿𝙻𝙸𝙴𝚂, 𝚂𝙰𝙶𝙾𝚃 𝙽𝙸 𝚂𝙺 '𝚈𝙰𝙽!",
+    "tag":"Education", "year":"July 28 2024",
+    "order":10,
+    "fb":"https://www.facebook.com/share/p/1CgJ4pWAP2/"},
+
+    "First Aid Kits & Trashbin":
+    {"title":"First Aid Kits & Trashbin",  "from":"ABYIP", "amount":"10,000",
+    "desc":"𝐓𝐈𝐆𝐍𝐀𝐍 | Para sa paghahanda sa nalalapit na araw ng pasukan, ang 𝗦𝗮𝗻𝗴𝗴𝘂𝗻𝗶𝗮𝗻𝗴 𝗞𝗮𝗯𝗮𝘁𝗮𝗮𝗻 𝗼𝗳𝗳𝗶𝗰𝗶𝗮𝗹𝘀 ng 𝗕𝗮𝗿𝗮𝗻𝗴𝗮𝘆 𝗚𝗮𝗿𝗶𝘁 𝗡𝗼𝗿𝘁𝗲, sa pamumuno ni 𝗦𝗞 𝗖𝗵𝗮𝗶𝗿𝗺𝗮𝗻, 𝗝𝗲𝗿𝘄𝗮𝘆𝗻𝗲 𝗣𝗮𝘀𝗰𝘂𝗮 ay namahagi ng first aid kits at trash bins sa 𝗚𝗮𝗿𝗶𝘁 𝗘𝗹𝗲𝗺𝗲𝗻𝘁𝗮𝗿𝘆 𝗦𝗰𝗵𝗼𝗼𝗹 at 𝗛𝗶𝗴𝗵𝘄𝗮𝘆 𝗥𝗲𝗴𝗶𝗼𝗻 𝗡𝗮𝘁𝗶𝗼𝗻𝗮𝗹 𝗛𝗶𝗴𝗵 𝗦𝗰𝗵𝗼𝗼𝗹",
+    "tag":"Education", "year":"July 25 2024",
+    "order":11,
+    "fb":"https://www.facebook.com/share/p/1FcwnvUrHr/"},
+
+    "6th National Youth Environmental Summit":
+    {"title":"6th National Youth Environmental Summit",  "from":"ABYIP", "amount":"10,000",
+    "desc":"𝐋𝐎𝐎𝐊 | Sangguniang Kabataan Chairperson of Barangay Garit Norte, 𝙃𝙤𝙣. 𝙅𝙚𝙧𝙬𝙖𝙮𝙣𝙚 𝙋𝙖𝙨𝙘𝙪𝙖, joined the 𝟲𝘁𝗵 𝗡𝗮𝘁𝗶𝗼𝗻𝗮𝗹 𝗬𝗼𝘂𝘁𝗵 𝗘𝗻𝘃𝗶𝗿𝗼𝗻𝗺𝗲𝗻𝘁𝗮𝗹 𝗦𝘂𝗺𝗺𝗶𝘁 held in Baguio City. With the theme: 𝑌𝑜𝑢𝑛𝑔 𝐶𝑙𝑖𝑚𝑎𝑡𝑒 𝐴𝑐𝑡𝑖𝑜𝑛𝑠 𝑡𝑜𝑤𝑎𝑟𝑑𝑠 𝐵𝑢𝑖𝑙𝑑𝑖𝑛𝑔 𝑆𝑢𝑠𝑡𝑎𝑖𝑛𝑎𝑏𝑙𝑒, 𝑃𝑒𝑎𝑐𝑒𝑓𝑢𝑙, 𝑎𝑛𝑑 𝑅𝑒𝑠𝑖𝑙𝑖𝑒𝑛𝑡 𝑆𝑐ℎ𝑜𝑜𝑙𝑠 𝑎𝑛𝑑 𝐶𝑜𝑚𝑚𝑢𝑛𝑖𝑡𝑖𝑒𝑠. The summit emphasized the importance of youth participation in environmental protection, good local governance, and sustainable development in communities across the Philippines.",
+    "tag":"Education", "year":"April 25 2024",
+    "order":12,
+    "fb":"https://www.facebook.com/share/p/1CfhLum9Kk/"},
+
+    "Community Center Lights":
+    {"title":"Community Center Lights",  "from":"ABYIP", "amount":"10,000",
+    "desc":"Naikabit na ang mga karagdagang ilaw at mga sockets sa community center ng barangay Garit Norte bilang tanda ng paghahanda sa darating na Mayor's Cup at Barangay Festival upang masiguro ang pagkakaroon ng sapat na liwanag sa kabuuan ng lugar nang ang mga manlalaro't manonood ay maging komportable.",
+    "tag":"Education", "year":"March 24, 2024",
+    "order":13,
+    "fb":"https://www.facebook.com/share/p/14vM9iWaEc3/"},
+
+    "Office Supplies":
+    {"title":"Office Supplies",  "from":"ABYIP", "amount":"10,000",
+    "desc":"Restocking the office supply for maximum productivity!",
+    "tag":"Education", "year":"March 24, 2024",
+    "order":14,
+    "fb":"https://www.facebook.com/share/p/1AYrmkuCkW/"},
+
+    "Sports Equipments":
+    {"title":"Sports Equipments",  "from":"ABYIP", "amount":"10,000",
+    "desc":"Nais po naming ipabatid na ang mga bagong biling sports equipment na ito ay hindi para sa liga na isasagawa sa nalalapit nating Barangay Fiesta kundi para po sa darating na Mayor's Cup ng ating bayan ng Echague.",
+    "tag":"Sports", "year":"March 23, 2024",
+    "order":15,
+    "fb":"https://www.facebook.com/share/p/1C5kQNbe2Y/"},
+
+    "BNEO 2024":
+    {"title":"BNEO 2024",  "from":"ABYIP", "amount":"10,000",
+    "desc":"𝐋𝐎𝐎𝐊 | The Barangay Officials of Garit Norte attended the 2 (two) days 𝐁𝐚𝐬𝐢𝐜 𝐎𝐫𝐢𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧 𝐂𝐨𝐮𝐫𝐬𝐞 𝐟𝐨𝐫 𝐁𝐚𝐫𝐚𝐧𝐠𝐚𝐲 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥𝐬 under 2024 Barangay Newly Elected Officials (𝐁𝐍𝐄𝐎) towards Grassroots Renewal and Empowerment for Accountable and Transparent (GREAT) Barangays Program. ",
+    "tag":"Education", "year":"March 1, 2024",
+    "order":16,
+    "fb":"https://www.facebook.com/share/p/14tabtGM8bf/"},
+
+    "December League 2023":
+    {"title":"December League 2023",  "from":"ABYIP", "amount":"10,000",
+    "desc":"Pagbati sa mga atletang kabataan ng Garit Norte na nagpakita ng lakas, dedikasyon at tunay na kahulugan ng isang manlalaro sa nakaraang Katipunan ng Kabataan December League 2023 na may temang, Pagpapatibay sa Pagkakaisa ng mga Kabataan sa Pamamagitan ng Iba't Ibang Pampalakasan na ginanap noong December 02 - 17, 2023 sa Garit Norte Community Center. ",
+    "tag":"Sports", "year":"December 02 to 17, 2023",
+    "order":17,
+    "fb":"https://www.facebook.com/share/p/1Ukb7JH2wE/"}
+
 },
 
 
@@ -69,7 +132,7 @@
     "order":1},
     
     "Anti-Rabies Vaccination Drive": 
-    {"title":"Anti-Rabies Vaccination Drive",
+    {"title":"Anti-Rabies Vaccination Drive 2026",
     "desc":"Highlights from the event",
     "year":"March 20 2026","order":2},
 
@@ -91,18 +154,128 @@
     "Tinig ng Tagumpay": 
     {"title":"Tinig ng Tagumpay 2025",
     "desc":"Highlights from the event",
-    "year":"April 26 2025","order":6},
+    "year":"April 24 2025","order":6},
 
     "GG&BB-awarding": 
     {"title":"Ginoo at Binibining Garit Norte 2025 Awarding",
     "desc":"Highlights from the event",
-    "year":"April 26 2025","order":7},
+    "year":"April 24 2025","order":7},
 
     "GG&BB-eveninggown": 
     {"title":"Ginoo at Binibining Garit Norte 2025 Evening Gown",
     "desc":"Highlights from the event",
-    "year":"April 26 2025","order":8}
-    
+    "year":"April 24 2025","order":8},
+
+    "Summer Wear": 
+    {"title":"Summer Wear",
+    "desc":"Highlights from the event",
+    "year":"April 24 2025","order":9},
+
+    "Production Number": 
+    {"title":"Production Number",
+    "desc":"Highlights from the event",
+    "year":"April 24 2025","order":10},
+
+    "GG&BB Candidates": 
+    {"title":"Candidates For Ginoo at Binibining Garit Norte 2025",
+    "desc":"Highlights from the event",
+    "year":"April 24 2025","order":11},
+
+    "Laro ng Lahi": 
+    {"title":"Laro ng Lahi 2025",
+    "desc":"Highlights from the event",
+    "year":"April 24 2025","order":12},
+
+    "BiseKlada": 
+    {"title":"BiseKlada 2025",
+    "desc":"Highlights from the event",
+    "year":"April 13 2025","order":13},
+
+    "Basketball League 2024": 
+    {"title":"Basketball League 2024",
+    "desc":"Highlights from the event",
+    "year":"December 14 2024","order":14},
+
+    "SKeer-Fest 2024": 
+    {"title":"SKeer-Fest 2024",
+    "desc":"Highlights from the event",
+    "year":"October 31 2024","order":15},
+
+    "NLC 2024": 
+    {"title":"National Learning Camp Garit Elementary School 2024",
+    "desc":"Highlights from the event",
+    "year":"July 18 2024","order":16},
+
+    "NLC 2024 HRNS": 
+    {"title":"National Learning Camp Highway Region National High School 2024",
+    "desc":"Highlights from the event",
+    "year":"July 9 2024","order":17},
+
+    "Anti Rabies Vaccination 2025": 
+    {"title":"Anti-Rabies Vaccination Drive 2025",
+    "desc":"Highlights from the event",
+    "year":"March 14 2025","order":18},
+
+    "GG&BB 2024 coronation": 
+    {"title":"Ginoo at Binibining Garit Norte 2024 Coronation", 
+    "desc":"Highlights from the event",
+    "year":"April 24 2024","order":19},
+
+    "GG&BB 2024 Candidates": 
+    {"title":"Ginoo at Binibining Garit Norte 2024 Candidates", 
+    "desc":"Highlights from the event",
+    "year":"April 17 2024","order":20},
+
+    "Laro ng Lahi 2024": 
+    {"title":"Laro ng Lahi 2024", 
+    "desc":"Highlights from the event",
+    "year":"April 14 2024","order":21},
+
+    "Meetings": 
+    {"title":"SK Council Meetings", 
+    "desc":"Highlights from the event",
+    "year":"All Years","order":22},
+
+    "Bible Study Program 2024": 
+    {"title":"Bible Study 2024", 
+    "desc":"Highlights from the event",
+    "year":"March 09 2024","order":23},
+
+    "1st 100 days of service": 
+    {"title":"1st 100 Days of Service", 
+    "desc":"Highlights from the event",
+    "year":"March 02 2024","order":24},
+
+    "Year End 2023": 
+    {"title":"Year-End Party 2023", 
+    "desc":"Highlights from the event",
+    "year":"December 23 2023","order":25},
+
+    "Bingo 2023": 
+    {"title":"Bingo sa Barangay 2023", 
+    "desc":"Highlights from the event",
+    "year":"December 23 2023","order":26},
+
+    "CCAS 2023": 
+    {"title":"CCAS 2023", 
+    "desc":"Highlights from the event",
+    "year":"December 10 2023","order":27},
+
+    "December League 2023": 
+    {"title":"December League 2023 Highlights", 
+    "desc":"Highlights from the event",
+    "year":"December 03 2023","order":28},
+
+    "Oath-taking": 
+    {"title":"SK Officials Oath-taking", 
+    "desc":"Highlights from the event",
+    "year":"November 21 2023","order":29},
+
+    "Campaign period": 
+    {"title":"Partido SAGAD!", 
+    "desc":"Highlights from the event",
+    "year":"2023","order":30}
+
 
   }
 }
