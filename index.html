@@ -620,7 +620,7 @@ function openAlbum(type,idx){
   const base=type==='p'?`images/projects/${encodeURIComponent(item.folder)}/`:`images/gallery/${encodeURIComponent(item.folder)}/`;
   album.photos=Array.from({length:item.count},(_,i)=>`${base}photo${i+1}.jpg`);
   document.getElementById('albTitle').textContent=item.title;
-  document.getElementById('albBody').textContent=item.desc;
+  document.getElementById('albBody').innerHTML=esc(item.desc2||item.desc).replace(/\n/g,'<br>');
   const grid=document.getElementById('albGrid');
   grid.innerHTML='';
   album.photos.forEach((src,i)=>{

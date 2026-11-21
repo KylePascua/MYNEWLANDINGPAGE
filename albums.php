@@ -23,6 +23,7 @@ function scanAlbums($dir, $type, $meta) {
             'fb'     => $m['fb'] ?? '',
             'from'   => $m['from'] ?? '',
             'amount' => $m['amount'] ?? '',
+            'desc2'  => $m['desc2'] ?? '',
         ];
     }
     usort($out, fn($a, $b) => [$a['order'], strcasecmp($a['folder'], $b['folder'])]
