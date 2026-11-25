@@ -305,6 +305,8 @@ footer strong{color:rgba(255,255,255,.8)}
 .member-card:hover .member-photo,
 .member-card:hover .member-photo-fb{transform:scale(1.2)}
 
+#members{background:linear-gradient(rgba(255,255,255,.5),rgba(255,255,255,.5)),url('map-bg.png') center/cover no-repeat}
+.member-card{background:rgba(255,255,255,.9)}
 </style>
 </head>
 <body>
@@ -435,19 +437,22 @@ footer strong{color:rgba(255,255,255,.8)}
       <div class="budget-grid">
         <div class="budget-card" onclick="openBudgetGallery(0)"><div class="budget-thumb"><img src="images/budget/ABYIP_2026_1.png" alt="ABYIP 2026" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2026</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
         <div class="budget-card" onclick="openBudgetGallery(1)"><div class="budget-thumb"><img src="images/budget/subyip_2026.png" alt="SUBYIP 2026" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2026</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
+        <div class="budget-card" onclick="openBudgetGallery(2)"><div class="budget-thumb"><img src="images/CDB/cdb-april-2026.png" alt="TRANSMITTALS 2026" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2026</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
       </div>
+      
       <div class="load-more-wrap" style="margin-top:0"><button class="btn-load" id="togglePrevBudget" onclick="togglePrevBudget()"><i class="fa-solid fa-clock-rotate-left"></i> Previous Budgets</button></div>
       <div id="prevBudget">
         <div class="budget-year-label" style="margin-top:1.5rem">Fiscal Year 2025</div>
         <div class="budget-grid">
-          <div class="budget-card" onclick="openBudgetGallery(2)"><div class="budget-thumb"><img src="images/budget/abyip-2023.jpg" alt="ABYIP 2025" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2025</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
-          <div class="budget-card" onclick="openBudgetGallery(3)"><div class="budget-thumb"><img src="images/budget/subyip-2023.jpg" alt="SUBYIP 2025" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2025</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
+          <div class="budget-card" onclick="openBudgetGallery(3)"><div class="budget-thumb"><img src="images/budget/abyip-2023.jpg" alt="ABYIP 2025" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2025</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
+          <div class="budget-card" onclick="openBudgetGallery(4)"><div class="budget-thumb"><img src="images/budget/subyip-2023.jpg" alt="SUBYIP 2025" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2025</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
         </div>
 
       <div class="budget-year-label">Fiscal Year 2024</div>
       <div class="budget-grid">
-        <div class="budget-card" onclick="openBudgetGallery(4)"><div class="budget-thumb"><img src="images/budget/abyip-2024-1.png" alt="ABYIP 2024" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2024</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
+        <div class="budget-card" onclick="openBudgetGallery(5)"><div class="budget-thumb"><img src="images/budget/abyip-2024-1.png" alt="ABYIP 2024" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2024</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
         <div class="budget-card" onclick="openBudgetGallery(5)"><div class="budget-thumb"><img src="images/budget/subyip-2024.jpg" alt="SUBYIP 2024" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2024</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
+        <div class="budget-card" onclick="openBudgetGallery(6)"><div class="budget-thumb"><img src="images/budget/Transmittal-2024/transmittal-jan-2024.png" alt="TRANSMITTALS 2024" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">TRANSMITTALS 2024</div><div class="budget-hint">Transmittal Letters— Fiscal Year 2024</div></div></div>
       </div>
 
       <div class="budget-year-label">Fiscal Year 2023</div>
@@ -575,8 +580,10 @@ let projects=[], gallery=[];
 const budgets=[
   {title:'ABYIP 2026',desc:'Annual Barangay/SK Youth Investment Program — Fiscal Year 2026',files:['images/budget/ABYIP_2026_1.png','images/budget/ABYIP_2026_2.png']},
   {title:'SUBYIP 2026',desc:'Supplemental Barangay/SK Youth Investment Program — Fiscal Year 2026',files:['images/budget/subyip_2026.png']},
+  {title:'TRANSMITTALS 2026',desc:'Transmittal Letters— Fiscal Year 2026',files:['images/CDB/cdb-april-2026.png']},
   {title:'ABYIP 2024',desc:'Annual Barangay/SK Youth Investment Program — Fiscal Year 2024',files:['images/budget/abyip-2024-1.png','images/budget/abyip-2024-2.png']},
   {title:'SUBYIP 2024',desc:'Supplemental Barangay/SK Youth Investment Program — Fiscal Year 2024',files:['images/budget/subyip-2024.jpg']},
+  {title:'TRANSMITTALS 2024',desc:'Transmittal Letters— Fiscal Year 2024',files:['images/budget/Transmittal-2024/transmittal-jan-2024.png']},
   {title:'ABYIP 2023',desc:'Annual Barangay/SK Youth Investment Program — Fiscal Year 2023',files:['images/budget/abyip-2023.jpg']},
   {title:'SUBYIP 2023',desc:'Supplemental Barangay/SK Youth Investment Program — Fiscal Year 2023',files:['images/budget/subyip-2023.jpg']},
 ];
