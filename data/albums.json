@@ -98,30 +98,30 @@
     "fb":"https://www.facebook.com/share/p/1FcwnvUrHr/"},
 
     "6th National Youth Environmental Summit":
-    {"title":"6th National Youth Environmental Summit",  "from":"ABYIP", "amount":"10,000",
+    {"title":"6th National Youth Environmental Summit",  "from":"ABYIP", "amount":"12,210.00",
     "desc":"𝐋𝐎𝐎𝐊 | Sangguniang Kabataan Chairperson of Barangay Garit Norte, 𝙃𝙤𝙣. 𝙅𝙚𝙧𝙬𝙖𝙮𝙣𝙚 𝙋𝙖𝙨𝙘𝙪𝙖, joined the 𝟲𝘁𝗵 𝗡𝗮𝘁𝗶𝗼𝗻𝗮𝗹 𝗬𝗼𝘂𝘁𝗵 𝗘𝗻𝘃𝗶𝗿𝗼𝗻𝗺𝗲𝗻𝘁𝗮𝗹 𝗦𝘂𝗺𝗺𝗶𝘁 held in Baguio City. With the theme: 𝑌𝑜𝑢𝑛𝑔 𝐶𝑙𝑖𝑚𝑎𝑡𝑒 𝐴𝑐𝑡𝑖𝑜𝑛𝑠 𝑡𝑜𝑤𝑎𝑟𝑑𝑠 𝐵𝑢𝑖𝑙𝑑𝑖𝑛𝑔 𝑆𝑢𝑠𝑡𝑎𝑖𝑛𝑎𝑏𝑙𝑒, 𝑃𝑒𝑎𝑐𝑒𝑓𝑢𝑙, 𝑎𝑛𝑑 𝑅𝑒𝑠𝑖𝑙𝑖𝑒𝑛𝑡 𝑆𝑐ℎ𝑜𝑜𝑙𝑠 𝑎𝑛𝑑 𝐶𝑜𝑚𝑚𝑢𝑛𝑖𝑡𝑖𝑒𝑠. The summit emphasized the importance of youth participation in environmental protection, good local governance, and sustainable development in communities across the Philippines.",
-    "tag":"Education", "year":"April 25 2024",
+    "tag":"Active Citizenship", "year":"April 25 2024",
     "order":12,
     "fb":"https://www.facebook.com/share/p/1CfhLum9Kk/"},
 
     "Community Center Lights":
-    {"title":"Community Center Lights",  "from":"ABYIP", "amount":"10,000",
+    {"title":"Community Center Lights",  "from":"SUBYIP 2024", "amount":"21,948.62",
     "desc":"Naikabit na ang mga karagdagang ilaw at mga sockets sa community center ng barangay Garit Norte bilang tanda ng paghahanda sa darating na Mayor's Cup at Barangay Festival upang masiguro ang pagkakaroon ng sapat na liwanag sa kabuuan ng lugar nang ang mga manlalaro't manonood ay maging komportable.",
-    "tag":"Education", "year":"March 24, 2024",
+    "tag":"Social Inclusion and Equity", "year":"March 24, 2024",
     "order":13,
     "fb":"https://www.facebook.com/share/p/14vM9iWaEc3/"},
 
     "Office Supplies":
-    {"title":"Office Supplies",  "from":"ABYIP", "amount":"10,000",
+    {"title":"Office Supplies",  "from":"ABYIP", "amount":"23,140.42",
     "desc":"Restocking the office supply for maximum productivity!",
-    "tag":"Education", "year":"March 24, 2024",
+    "tag":"Other Services", "year":"March 24, 2024",
     "order":14,
     "fb":"https://www.facebook.com/share/p/1AYrmkuCkW/"},
 
     "Sports Equipments":
-    {"title":"Sports Equipments",  "from":"ABYIP", "amount":"10,000",
+    {"title":"Sports Equipments",  "from":"ABYIP", "amount":"21, 512.32",
     "desc":"Nais po naming ipabatid na ang mga bagong biling sports equipment na ito ay hindi para sa liga na isasagawa sa nalalapit nating Barangay Fiesta kundi para po sa darating na Mayor's Cup ng ating bayan ng Echague.",
-    "tag":"Sports", "year":"March 23, 2024",
+    "tag":"Social Inclusion and Equity", "year":"March 23, 2024",
     "order":15,
     "fb":"https://www.facebook.com/share/p/1C5kQNbe2Y/"},
 
@@ -139,13 +139,36 @@
     "order":17,
     "fb":"https://www.facebook.com/share/p/1Ukb7JH2wE/"},
 
-    "Fidelity":
-    {"title":"Fidelity Bond",  "from":"ABYIP", "amount":"10,000",
+    "Trashbin Distribution 2026":
+    {"title":"Trashbin Distribution",  "from":"ABYIP", "amount":"10,000",
     "desc":"Pagbati sa mga atletang kabataan ng Garit Norte na nagpakita ng lakas, dedikasyon at tunay na kahulugan ng isang manlalaro sa nakaraang Katipunan ng Kabataan December League 2023 na may temang, Pagpapatibay sa Pagkakaisa ng mga Kabataan sa Pamamagitan ng Iba't Ibang Pampalakasan na ginanap noong December 02 - 17, 2023 sa Garit Norte Community Center. ",
     "tag":"Sports", "year":"December 02 to 17, 2023",
     "order":18,
-    "fb":""}
+    "fb":""},
+
+    "Other Transactions 2024":
+    {"title":"Other Transactions 2024",  "from":"ABYIP", "amount":"10,000",
+    "desc":"Tax Payment, Fidelity Bond, Honorarium of SK Officials and Other Miscellaneous Transactions",
+    "tag":"Sports", "year":"January to December, 2024",
+    "order":19,
+    "fb":""},
+
+    "Fiesta 2024 Celebration":
+    {"title":"Fiesta 2024 Celebration",  "from":"ABYIP", "amount":"24,000.00",
+    "desc":"Celebration of the annual fiesta with various activities and events",
+    "tag":"Social Inclusion and Equity", "year":"April 21, 2024",
+    "order":20,
+    "fb":""},
+
     
+    "Mayors Cup  Players Jersey":
+    {"title":"Mayors Cup  Players Jersey",  "from":"SUBYIP 2024", "amount":"19,584.00",
+    "desc":"HUMANDA NA ANG LAHAT! SAPAGKAT NARITO NA SILA. \n Malugod naming ipinakikilala sa inyo ang mga makikisig at mahuhusay na manlalaro na magpapamalas ng kanilang angking galing sa larangan ng basketball sa darating na Inter Barangay Basketball League! Ang kanilang mga karakter sa loob ng palaruan ay ipamamalas na magtutulak sa kanila upang makamit ang inaasam na tagumpay. Tandaan, ang paglalaro ay nasa isip at ang panalo ay nasa puso kaya't palaging piliin na maging isang mabuting manlalaro. Gabayan nawa kayo ng Maykapal.",
+    "tag":"Social Inclusion and Equity", "year":"April 09, 2024",
+    "order":20,
+    "fb":"https://www.facebook.com/share/p/19qLvf3Fro/"}
+    
+
 
 },
 

@@ -24,11 +24,11 @@ $safeSubject = htmlspecialchars($subject);
 $safeMessage = nl2br(htmlspecialchars($message));
 
 $html = "<p><strong>Name:</strong> $safeName<br>
-         <strong>Email:</strong> $safeEmail<br>
+         <strong>From Email:</strong> $safeEmail<br>
          <strong>Subject:</strong> $safeSubject</p>
          <p>$safeMessage</p>";
 
-$text = "Name: $name\nEmail: $email\nSubject: $subject\n\n$message";
+$text = "Name: $name\nFrom Email: $email\nSubject: $subject\n\n$message";
 
 $sent = cso_send_mail(
     'garitnorte00@gmail.com',     // SK inbox that receives messages
