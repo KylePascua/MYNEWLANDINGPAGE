@@ -19,7 +19,7 @@ function scanAlbums($dir, $type, $meta) {
             'tag'    => $m['tag'] ?? '',
             'year'   => $m['year'] ?? '',
             'order'  => $m['order'] ?? 999,
-            'count'  => count(glob("$dir/$f/photo*.jpg")),
+            'count'  => count(glob("$dir/$f/photo*.{jpg,jpeg,png,JPG,JPEG,PNG}", GLOB_BRACE)),
             'fb'     => $m['fb'] ?? '',
             'from'   => $m['from'] ?? '',
             'amount' => $m['amount'] ?? '',

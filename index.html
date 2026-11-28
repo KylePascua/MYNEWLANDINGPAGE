@@ -59,7 +59,7 @@ section{padding:clamp(2.5rem,6vw,5rem) clamp(1rem,4vw,3rem);width:100%;overflow-
 .about-img-wrap{position:relative;background:transparent;overflow:hidden;aspect-ratio:1/1;width:100%;max-width:400px}
 #ringCanvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .about-text{color:var(--ink-soft);line-height:1.8;font-size:.95rem;margin-top:.85rem}
-.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:1.5rem}
+.about-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin-top:1.5rem}
 .stat-box{background:var(--white);border:1.5px solid var(--green-light);border-radius:var(--radius);padding:.85rem .5rem;text-align:center}
 .stat-num{font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:800;color:var(--green-darker)}
 .stat-lbl{font-size:.72rem;color:var(--ink-soft);margin-top:.2rem}
@@ -305,8 +305,23 @@ footer strong{color:rgba(255,255,255,.8)}
 .member-card:hover .member-photo,
 .member-card:hover .member-photo-fb{transform:scale(1.2)}
 
-#members{background:linear-gradient(rgba(255,255,255,.5),rgba(255,255,255,.5)),url('map-bg.png') center/cover no-repeat}
+#members{background:linear-gradient(rgba(255,255,255,.5),rgba(255,255,255,.5)),url('') center/cover no-repeat}
 .member-card{background:rgba(255,255,255,.9)}
+
+#graduates{background:var(--bg)}
+.grad-stage{position:relative;height:520px;margin-top:1.5rem;overflow:hidden;perspective:1200px;cursor:ew-resize;touch-action:pan-y}
+.grad-deck{position:absolute;inset:0;transform-style:preserve-3d}
+.grad-card{position:absolute;top:50%;left:50%;width:420px;aspect-ratio:5/4;padding:8px;border-radius:10px;background:var(--white);border:1px solid var(--green-light);box-shadow:var(--card-shadow);cursor:pointer;will-change:transform,opacity;}
+.grad-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:6px;display:block}
+.grad-card .gname{margin-top:8px;font-family:'Poppins',sans-serif;font-weight:700;font-size:.9rem;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.grad-card .grole{font-size:.75rem;color:var(--green-dark);font-weight:600;white-space:normal;line-height:1.3}
+.grad-stage,.grad-deck{will-change:transform}
+.grad-card{text-align:center}
+.grad-card .gname,.grad-card .grole{text-align:center}
+@media(max-width:650px){.grad-stage{height:520px}.grad-card{width:300px;aspect-ratio:auto}.grad-card img{height:auto;aspect-ratio:4/3}}
+
+
+@media(max-width:640px){.about-stats{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -357,6 +372,7 @@ footer strong{color:rgba(255,255,255,.8)}
           <div class="stat-box"><div class="stat-num">50+</div><div class="stat-lbl">Projects Done</div></div>
           <div class="stat-box"><div class="stat-num">9</div><div class="stat-lbl">SK Officials</div></div>
           <div class="stat-box"><div class="stat-num">100%</div><div class="stat-lbl">Transparent</div></div>
+           <div class="stat-box"><div class="stat-num">100%</div><div class="stat-lbl">Transparent</div></div>
         </div>
       </div>
     </div>
@@ -372,6 +388,17 @@ footer strong{color:rgba(255,255,255,.8)}
   </div>
   <div class="card-grid" id="projectGrid"></div>
   <div class="load-more-wrap"><button class="btn-load" id="loadMoreProjects" onclick="loadMore('projectGrid','loadMoreProjects')"><i class="fa-solid fa-plus"></i> Load More Projects</button></div>
+</section>
+
+<section id="graduates">
+  <div style="max-width:1100px;margin:0 auto">
+    <div class="section-label">Our Graduates</div>
+    <h2 class="section-title">Proud Graduates & Board Passers of Garit Norte</h2>
+    <p class="section-desc">Congratulations to the youth of Garit Norte who finished their studies.</p>
+  </div>
+  <div class="grad-stage" id="gradStage">
+    <div class="grad-deck" id="gradDeck"></div>
+  </div>
 </section>
 
 <section id="members">
@@ -851,6 +878,101 @@ document.getElementById('contactForm').addEventListener('submit',async function(
 });
 
 loadAlbums();
+
+
+/* ===== Graduates filmstrip ===== */
+(function(){
+  const stage=document.getElementById('gradStage');
+  const deck=document.getElementById('gradDeck');
+  let grads=[], phase=0, target=0;
+
+  function wrapped(i){
+    const n=grads.length;
+    let d=i-phase;
+    while(d>n/2)d-=n;
+    while(d<-n/2)d+=n;
+    return d;
+  }
+
+  function layout(){
+    const compact=innerWidth<650;
+    grads.forEach((g,i)=>{
+      const d=wrapped(i), dist=Math.abs(d);
+      const focus=Math.exp(-dist*dist*1.2);
+      const x=compact? d*120 : d*330;
+      const y=compact? 0 : dist*8;
+      const z=focus*140-dist*140;
+      const s=0.6+focus*0.45;
+      g.el.style.transform=`translate(-50%,-50%) translate3d(${x}px,${y}px,${z}px) rotateY(${compact?-d*6:-d*14}deg) scale(${s})`;
+      g.el.style.opacity=Math.max(0.2,focus+0.25).toFixed(2);
+      g.el.style.zIndex=Math.round(1000-dist*100);
+    });
+  }
+
+  function move(step){ target+=step; }
+
+  let lastPhase=null;
+  function animate(){
+    if(Math.abs(target-phase)>0.0005){
+      phase+=(target-phase)*0.06;
+      layout();
+    } else if(lastPhase!==target){
+      phase=target;
+      layout();
+    }
+    lastPhase=target;
+    requestAnimationFrame(animate);
+  }
+
+  let startX=null;
+  stage.addEventListener('pointerdown',e=>{startX=e.clientX;});
+  stage.addEventListener('pointerup',e=>{
+    if(startX===null)return;
+    const dx=e.clientX-startX;
+    if(Math.abs(dx)>30) move(dx<0?1:-1);
+    startX=null;
+  });
+  stage.addEventListener('wheel',e=>{
+    e.preventDefault();
+    move(Math.sign(e.deltaY||e.deltaX));
+  },{passive:false});
+  addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight')move(1);
+    if(e.key==='ArrowLeft')move(-1);
+  });
+
+  fetch('graduates.php',{cache:'no-store'})
+    .then(r=>r.json())
+    .then(data=>{
+      grads=data;
+      deck.innerHTML='';
+      grads.forEach((g,i)=>{
+        const el=document.createElement('div');
+        el.className='grad-card';
+        el.innerHTML=`<img src="${esc(g.photo)}" alt="${esc(g.name)}" onerror="this.onerror=null;this.style.background='var(--green-light)';this.alt=''">
+          <div class="gname">${esc(g.name)}</div>
+          <div class="grole">${esc(g.role)}</div>
+          ${g.role2?`<div class="grole">${esc(g.role2)}</div>`:''}`;
+        el.addEventListener('click',()=>{ target=i+Math.round(phase-i); move(0); });
+        deck.appendChild(el);
+        g.el=el;
+      });
+      animate();
+    })
+    .catch(err=>console.error('Could not load graduates:',err));
+
+      /* ===== Auto-slide ===== */
+  const AUTO_MS=4000;          // time between slides (4 seconds)
+  let paused=false;
+  stage.addEventListener('mouseenter',()=>paused=true);
+  stage.addEventListener('mouseleave',()=>paused=false);
+  stage.addEventListener('pointerdown',()=>paused=true);
+  stage.addEventListener('pointerup',()=>setTimeout(()=>paused=false,2000));
+  setInterval(()=>{
+    if(!paused && grads.length>1) move(1);
+  }, AUTO_MS);
+
+})();
 </script>
 
 <script>
