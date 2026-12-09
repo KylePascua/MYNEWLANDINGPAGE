@@ -322,6 +322,15 @@ footer strong{color:rgba(255,255,255,.8)}
 
 
 @media(max-width:640px){.about-stats{grid-template-columns:repeat(2,1fr)}}
+
+.proj-filter{max-width:1400px;margin:0 auto 1.5rem;display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+#projSearch{flex:1 1 260px;padding:.6rem .9rem;border:1.5px solid var(--green-light);border-radius:8px;font-family:'Inter',sans-serif;font-size:.88rem;outline:none}
+#projSearch:focus{border-color:var(--green)}
+.proj-pills{display:flex;flex-wrap:wrap;gap:.5rem}
+.pill{font-family:'Poppins',sans-serif;font-size:.78rem;font-weight:600;padding:.4rem .9rem;border-radius:20px;border:1px solid var(--green-light);background:var(--white);color:var(--ink-soft);cursor:pointer;transition:background .2s,color .2s}
+.pill:hover{border-color:var(--green)}
+.pill.active{background:var(--green-dark);color:#fff;border-color:var(--green-dark)}
+
 </style>
 </head>
 <body>
@@ -384,8 +393,21 @@ footer strong{color:rgba(255,255,255,.8)}
     <div>
       <div class="section-label">What We've Done</div>
       <h2 class="section-title">Projects &amp; Accomplishments</h2>
+      <p class="section-desc">Congratulations to the youth of Garit Norte who finished their studies.</p>
     </div>
   </div>
+  <div class="proj-filter">
+  <input type="text" id="projSearch" placeholder="Search projects..." />
+  <div class="proj-pills" id="projPills">
+    <button class="pill active" data-tag="all">All Projects</button>
+    <button class="pill" data-tag="Sports">Sports</button>
+    <button class="pill" data-tag="Education">Education</button>
+    <button class="pill" data-tag="Governance">Governance</button>
+    <button class="pill" data-tag="Social Inclusion and Equity">Social Inclusion</button>
+    <button class="pill" data-tag="Health">Health</button>
+    <button class="pill" data-tag="Environment">Environment</button>
+  </div>
+</div>
   <div class="card-grid" id="projectGrid"></div>
   <div class="load-more-wrap"><button class="btn-load" id="loadMoreProjects" onclick="loadMore('projectGrid','loadMoreProjects')"><i class="fa-solid fa-plus"></i> Load More Projects</button></div>
 </section>
@@ -662,6 +684,7 @@ async function loadAlbums(){
   document.querySelector('#galGrid .card-grid').innerHTML=gallery.map((g,i)=>cardHTML(g,'g',i,false)).join('');
   document.querySelector('.gal-track').innerHTML=gallery.map((g,i)=>cardHTML(g,'g',i,false)).join('');
   startGalleryAuto();
+  applyProjFilter();
 }
 
 /* ===== Album viewer (grid, then zoom) ===== */
@@ -825,13 +848,14 @@ function closeModal(id){
 function closeBg(e,id){if(e.target===document.getElementById(id))closeModal(id);}
 
 function loadMore(gridId,btnId){
+  document.querySelectorAll('#'+gridId+' .proj-card').forEach(c=>c.dataset.expanded='1');
   document.querySelectorAll('#'+gridId+' .proj-card.hidden').forEach(c=>c.classList.remove('hidden'));
   const btn=document.getElementById(btnId);
   btn.innerHTML='<i class="fa-solid fa-minus"></i> Show Less';
   btn.onclick=()=>showLess(gridId,btnId);
 }
 function showLess(gridId,btnId){
-  document.querySelectorAll('#'+gridId+' .proj-card').forEach((c,i)=>{if(i>=4)c.classList.add('hidden');});
+  document.querySelectorAll('#'+gridId+' .proj-card').forEach((c,i)=>{delete c.dataset.expanded; if(i>=4)c.classList.add('hidden');});
   const btn=document.getElementById(btnId);
   btn.innerHTML='<i class="fa-solid fa-plus"></i> Load More Projects';
   btn.onclick=()=>loadMore(gridId,btnId);
@@ -877,6 +901,38 @@ document.getElementById('contactForm').addEventListener('submit',async function(
     if(res.ok)this.reset();
   }catch(err){status.textContent='Network error. Please try again.';}
 });
+
+
+/* ===== Project filter ===== */
+let activeTag='all';
+function applyProjFilter(){
+  const q=document.getElementById('projSearch').value.trim().toLowerCase();
+  const isAll=activeTag==='all' && !q;
+  const cards=[...document.querySelectorAll('#projectGrid .proj-card')];
+  cards.forEach((card,i)=>{
+    const title=card.querySelector('.proj-title')?.textContent.toLowerCase()||'';
+    const tag=card.querySelector('.proj-tag')?.textContent||'';
+    const match=(activeTag==='all'||tag===activeTag)&&(!q||title.includes(q));
+    if(isAll){
+      // no filter active: keep the normal 4-card limit
+      card.style.display='';
+      card.classList.toggle('hidden', i>=4 && !card.dataset.expanded);
+    }else{
+      // filter active: show every match, ignore the limit
+      card.style.display=match?'':'none';
+      card.classList.remove('hidden');
+    }
+  });
+}
+document.getElementById('projPills').addEventListener('click',e=>{
+  const b=e.target.closest('.pill');
+  if(!b)return;
+  document.querySelectorAll('#projPills .pill').forEach(p=>p.classList.remove('active'));
+  b.classList.add('active');
+  activeTag=b.dataset.tag;
+  applyProjFilter();
+});
+document.getElementById('projSearch').addEventListener('input',applyProjFilter);
 
 loadAlbums();
 
