@@ -331,6 +331,13 @@ footer strong{color:rgba(255,255,255,.8)}
 .pill:hover{border-color:var(--green)}
 .pill.active{background:var(--green-dark);color:#fff;border-color:var(--green-dark)}
 
+
+/* for navbar */
+nav{transition:transform .3s ease}
+nav.nav-hidden{transform:translateY(-100%)}
+
+
+
 </style>
 </head>
 <body>
@@ -339,12 +346,12 @@ footer strong{color:rgba(255,255,255,.8)}
   <div class="nav-logo-fb"><img src="logo.jfif" alt="SKGARITNORTE Logo" onerror="this.style.display='none'"/></div>
   <span class="nav-brand">SKGARITNORTE</span>
   <ul class="nav-links" id="navLinks">
-    <li><a href="#about">About</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#members">Members</a></li>
-    <li><a href="#gallery">Gallery</a></li>
-    <li><a href="#budget">Budget</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="#about">Our Story</a></li>
+    <li><a href="#projects">What We've Done</a></li>
+    <li><a href="#members">The Team</a></li>
+    <li><a href="#gallery">Memories</a></li>
+    <li><a href="#budget">Transparency</a></li>
+    <li><a href="#contact">Get In Touch</a></li>
   </ul>
   <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
@@ -400,12 +407,15 @@ footer strong{color:rgba(255,255,255,.8)}
   <input type="text" id="projSearch" placeholder="Search projects..." />
   <div class="proj-pills" id="projPills">
     <button class="pill active" data-tag="all">All Projects</button>
-    <button class="pill" data-tag="Sports">Sports</button>
-    <button class="pill" data-tag="Education">Education</button>
-    <button class="pill" data-tag="Governance">Governance</button>
-    <button class="pill" data-tag="Social Inclusion and Equity">Social Inclusion</button>
+    <button class="pill" data-tag="Peace-Building & Security">Peace Building & Security</button>
+    <button class="pill" data-tag="Social Inclusion and Equity">Social Inclusion & Equity</button>
     <button class="pill" data-tag="Health">Health</button>
     <button class="pill" data-tag="Environment">Environment</button>
+    <button class="pill" data-tag="Agriculture">Agriculture</button>
+    <button class="pill" data-tag="Education">Education</button>
+    <button class="pill" data-tag="Governance">Governance</button>
+    <button class="pill" data-tag="Sports">Sports</button>
+    <button class="pill" data-tag="Others">Others</button>
   </div>
 </div>
   <div class="card-grid" id="projectGrid"></div>
@@ -487,7 +497,7 @@ footer strong{color:rgba(255,255,255,.8)}
       <div class="budget-grid">
         <div class="budget-card" onclick="openBudgetGallery(0)"><div class="budget-thumb"><img src="images/budget/ABYIP_2026_1.png" alt="ABYIP 2026" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2026</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
         <div class="budget-card" onclick="openBudgetGallery(1)"><div class="budget-thumb"><img src="images/budget/subyip_2026.png" alt="SUBYIP 2026" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2026</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
-        <div class="budget-card" onclick="openBudgetGallery(2)"><div class="budget-thumb"><img src="images/CDB/cdb-april-2026.png" alt="TRANSMITTALS 2026" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2026</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
+        <div class="budget-card" onclick="openBudgetGallery(2)"><div class="budget-thumb"><img src="images/budget/Transmittal-2026/cbd-april.png" alt="TRANSMITTALS 2026" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2026</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
       </div>
       
       <div class="load-more-wrap" style="margin-top:0"><button class="btn-load" id="togglePrevBudget" onclick="togglePrevBudget()"><i class="fa-solid fa-clock-rotate-left"></i> Previous Budgets</button></div>
@@ -495,8 +505,8 @@ footer strong{color:rgba(255,255,255,.8)}
         <div class="budget-year-label" style="margin-top:1.5rem">Fiscal Year 2025</div>
         <div class="budget-grid">
           <div class="budget-card" onclick="openBudgetGallery(6)"><div class="budget-thumb"><img src="images/budget/abyip2025-1.png" alt="ABYIP 2025" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">ABYIP 2025</div><div class="budget-hint">Annual Barangay/SK Youth Investment Program</div></div></div>
-          <div class="budget-card" onclick="openBudgetGallery(7)"><div class="budget-thumb"><img src="images/budget/supplemental 2025.png" alt="SUBYIP 2025" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2025</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
-           <div class="budget-card" onclick="openBudgetGallery(8)"><div class="budget-thumb"><img src="images/budget/supplemental 2025.png" alt="SUBYIP 2025" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">TRANSMITTALS 2025</div><div class="budget-hint">Transmittal Letters— Fiscal Year 2025</div></div></div>
+          <div class="budget-card" onclick="openBudgetGallery(7)"><div class="budget-thumb"><img src="images/budget/SUBYIP-2025.png" alt="SUBYIP 2025" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">SUBYIP 2025</div><div class="budget-hint">Supplemental Barangay/SK Youth Investment Program</div></div></div>
+           <div class="budget-card" onclick="openBudgetGallery(8)"><div class="budget-thumb"><img src="images/budget/Transmittal-2025/cbd-jan.png" alt="TRANSMITTALS 2025" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="budget-thumb-fb" style="display:none"><i class="fa-solid fa-file-invoice-dollar"></i></div><div class="budget-expand"><i class="fa-solid fa-expand"></i> View</div></div><div class="budget-info"><div class="budget-type">TRANSMITTALS 2025</div><div class="budget-hint">Transmittal Letters— Fiscal Year 2025</div></div></div>
         </div>
 
       <div class="budget-year-label">Fiscal Year 2024</div>
@@ -604,6 +614,23 @@ footer strong{color:rgba(255,255,255,.8)}
 
 <script>
 
+/* ===== Hide navbar on scroll down ===== */
+(function(){
+  let lastY=window.scrollY;
+  const nav=document.getElementById('navbar');
+  window.addEventListener('scroll',()=>{
+    const y=window.scrollY;
+    if(y<=nav.offsetHeight){
+      nav.classList.remove('nav-hidden');   // always show near the top
+    }else if(y>lastY+5){
+      nav.classList.add('nav-hidden');      // scrolling down
+    }else if(y<lastY-5){
+      nav.classList.remove('nav-hidden');   // scrolling up
+    }
+    lastY=y;
+  },{passive:true});
+})();
+
   /* ===== Hero logo: remove white background in the browser ===== */
 (function(){
   const v=document.getElementById('heroVid');
@@ -629,16 +656,43 @@ footer strong{color:rgba(255,255,255,.8)}
 /* ===== Data (filled from albums.php) ===== */
 let projects=[], gallery=[];
 const budgets=[
+// 0 ABYIP 2026
   {title:'ABYIP 2026',desc:'Annual Barangay/SK Youth Investment Program — Fiscal Year 2026',files:['images/budget/ABYIP_2026_1.png','images/budget/ABYIP_2026_2.png']},
+
+// 1 SUBYIP 2026
   {title:'SUBYIP 2026',desc:'Supplemental Barangay/SK Youth Investment Program — Fiscal Year 2026',files:['images/budget/subyip_2026.png']},
-  {title:'TRANSMITTALS 2026',desc:'Transmittal Letters— Fiscal Year 2026',files:['images/CDB/cdb-april-2026.png']},
+  
+// 2 TRANSMITTALS 2026  
+  {title:'TRANSMITTALS 2026',desc:'Transmittal Letters— Fiscal Year 2026',
+  files:['images/budget/Transmittal-2026/cbd-jan.png', 'images/budget/Transmittal-2026/cbd-feb.png', 'images/budget/Transmittal-2026/cbd-march.png', 
+         'images/budget/Transmittal-2026/cbd-april.png', 'images/budget/Transmittal-2026/cbd-may.png', 'images/budget/Transmittal-2026/cbd-june.png',
+         'images/budget/Transmittal-2026/cbd-july.png', 'images/budget/Transmittal-2026/cbd-aug.png', 'images/budget/Transmittal-2026/cbd-sep.png', 
+         'images/budget/Transmittal-2026/cbd-oct.png', 'images/budget/Transmittal-2026/cbd-nov.png', 'images/budget/Transmittal-2026/cbd-dec.png',
+         'images/budget/Transmittal-2026/raaf-jan.png', 'images/budget/Transmittal-2026/raaf-feb.png', 'images/budget/Transmittal-2026/raaf-march.png',
+         'images/budget/Transmittal-2026/raaf-april.png', 'images/budget/Transmittal-2026/raaf-may.png', 'images/budget/Transmittal-2026/raaf-june.png',
+         'images/budget/Transmittal-2026/raaf-july.png',  'images/budget/Transmittal-2026/raaf-aug.png', 'images/budget/Transmittal-2026/raaf-sep.png',
+         'images/budget/Transmittal-2026/raaf-oct.png', 'images/budget/Transmittal-2026/raaf-nov.png', 'images/budget/Transmittal-2026/raaf-dec.png',
+         'images/budget/Transmittal-2026/soci-jan.png', 'images/budget/Transmittal-2026/soci-feb.png', 'images/budget/Transmittal-2026/soci-march.png',
+         'images/budget/Transmittal-2026/soci-april.png', 'images/budget/Transmittal-2026/soci-may.png', 'images/budget/Transmittal-2026/soci-june.png',
+         'images/budget/Transmittal-2026/soci-july.png', 'images/budget/Transmittal-2026/soci-aug.png', 'images/budget/Transmittal-2026/soci-sep.png',
+         'images/budget/Transmittal-2026/soci-oct.png', 'images/budget/Transmittal-2026/soci-nov.png', 'images/budget/Transmittal-2026/soci-dec.png',
+         'images/budget/Transmittal-2026/transmittal-jan.png','images/budget/Transmittal-2026/transmittal-feb.png', 'images/budget/Transmittal-2026/transmittal-march.png',
+         'images/budget/Transmittal-2026/transmittal-april.png', 'images/budget/Transmittal-2026/transmittal-may.png', 'images/budget/Transmittal-2026/transmittal-june.png',
+         'images/budget/Transmittal-2026/transmittal-july.png', 'images/budget/Transmittal-2026/transmittal-aug.png', 'images/budget/Transmittal-2026/transmittal-sep.png',
+         'images/budget/Transmittal-2026/tranmittal-oct.png', 'images/budget/Transmittal-2026/tranmittal-nov.png', 'images/budget/Transmittal-2026/transmittal-dec.png']},
+
+// 3 ABYIP 2024
   {title:'ABYIP 2024',desc:'Annual Barangay/SK Youth Investment Program — Fiscal Year 2024',files:['images/budget/abyip 2024_p1.png','images/budget/abyip 2024_p2.png', 'images/budget/abyip 2024_p3.png', 'images/budget/abyip 2024_p4.png', 'images/budget/abyip 2024_p5.png', 'images/budget/abyip 2024_p6.png']},
+  
+// 4 SUBYIP 2024
   {title:'SUBYIP 2024',desc:'Supplemental Barangay/SK Youth Investment Program — Fiscal Year 2024',files:['images/budget/supplemental 2024.png']},
+  
+// 5 TRANSMITTALS 2024
   {title:'TRANSMITTALS 2024',desc:'Transmittal Letters, Check Disbursement Vouchers, RAAF, and Summary of Checks Issued— Fiscal Year 2024',
   files:['images/budget/Transmittal-2024/transmittal-jan.png','images/budget/Transmittal-2024/transmittal-feb.png', 'images/budget/Transmittal-2024/transmittal-march.png', 
          'images/budget/Transmittal-2024/transmittal-april.png', 'images/budget/Transmittal-2024/transmittal-may.png', 'images/budget/Transmittal-2024/transmittal-june.png',
          'images/budget/Transmittal-2024/transmittal-july.png', 'images/budget/Transmittal-2024/transmittal-aug.png', 'images/budget/Transmittal-2024/transmittal-sep.png', 
-         'images/budget/Transmittal-2024/tranmittal-oct.png', 'images/budget/Transmittal-2024/tranmittal-nov.png', 'images/budget/Transmittal-2024/tranmittal-dec.png',
+         'images/budget/Transmittal-2024/tranmittal-oct.png', 'images/budget/Transmittal-2024/tranmittal-nov.png', 'images/budget/Transmittal-2024/transmittal-dec.png',
          'images/budget/Transmittal-2024/cbd-jan.png', 'images/budget/Transmittal-2024/cbd-feb.png', 'images/budget/Transmittal-2024/cbd-march.png',
          'images/budget/Transmittal-2024/cbd-april.png', 'images/budget/Transmittal-2024/cbd-may.png', 'images/budget/Transmittal-2024/cbd-june.png',
          'images/budget/Transmittal-2024/cbd-july.png', 'images/budget/Transmittal-2024/cbd-aug.png', 'images/budget/Transmittal-2024/cbd-sep.png',
@@ -651,8 +705,31 @@ const budgets=[
          'images/budget/Transmittal-2024/soci-april.png', 'images/budget/Transmittal-2024/soci-may.png', 'images/budget/Transmittal-2024/soci-june.png',
          'images/budget/Transmittal-2024/soci-july.png', 'images/budget/Transmittal-2024/soci-aug.png', 'images/budget/Transmittal-2024/soci-sep.png',
          'images/budget/Transmittal-2024/soci-oct.png', 'images/budget/Transmittal-2024/soci-nov.png', 'images/budget/Transmittal-2024/soci-dec.png']},
+
+// 6 ABYIP 2025
   {title:'ABYIP 2025',desc:'Annual Barangay/SK Youth Investment Program — Fiscal Year 2025',files:['images/budget/abyip2025-1.png','images/budget/abyip2025-2.png']},
-  {title:'SUBYIP 2025',desc:'Supplemental Barangay/SK Youth Investment Program — Fiscal Year 2025',files:['images/budget/supplemental 2025.png']},
+  
+// 7 SUBYIP 2025 
+  {title:'SUBYIP 2025',desc:'Supplemental Barangay/SK Youth Investment Program — Fiscal Year 2025',files:['images/budget/SUBYIP-2025.png']},
+ 
+// 8 TRANSMITTALS 2025
+  {title:'TRANSMITTALS 2025',desc:'Transmittal Letters— Fiscal Year 2025',
+  files:['images/budget/Transmittal-2025/cbd-jan.png','images/budget/Transmittal-2025/cbd-feb.png', 'images/budget/Transmittal-2025/cbd-march.png', 
+         'images/budget/Transmittal-2025/cbd-april.png', 'images/budget/Transmittal-2025/cbd-may.png', 'images/budget/Transmittal-2025/cbd-june.png', 
+         'images/budget/Transmittal-2025/cbd-july.png', 'images/budget/Transmittal-2025/cbd-aug.png', 'images/budget/Transmittal-2025/cbd-sep.png', 
+         'images/budget/Transmittal-2025/cbd-oct.png', 'images/budget/Transmittal-2025/cbd-nov.png', 'images/budget/Transmittal-2025/cbd-dec.png',
+         'images/budget/Transmittal-2025/raaf-jan.png','images/budget/Transmittal-2025/raaf-feb.png', 'images/budget/Transmittal-2025/raaf-march.png',
+         'images/budget/Transmittal-2025/raaf-april.png', 'images/budget/Transmittal-2025/raaf-may.png', 'images/budget/Transmittal-2025/raaf-june.png',
+         'images/budget/Transmittal-2025/raaf-july.png',  'images/budget/Transmittal-2025/raaf-aug.png', 'images/budget/Transmittal-2025/raaf-sep.png',
+         'images/budget/Transmittal-2025/raaf-oct.png', 'images/budget/Transmittal-2025/raaf-nov.png', 'images/budget/Transmittal-2025/raaf-dec.png',
+         'images/budget/Transmittal-2025/soci-jan.png','images/budget/Transmittal-2025/soci-feb.png', 'images/budget/Transmittal-2025/soci-march.png',
+         'images/budget/Transmittal-2025/soci-april.png', 'images/budget/Transmittal-2025/soci-may.png', 'images/budget/Transmittal-2025/soci-june.png',
+         'images/budget/Transmittal-2025/soci-july.png', 'images/budget/Transmittal-2025/soci-aug.png', 'images/budget/Transmittal-2025/soci-sep.png',
+         'images/budget/Transmittal-2025/soci-oct.png', 'images/budget/Transmittal-2025/soci-nov.png', 'images/budget/Transmittal-2025/soci-dec.png',
+         'images/budget/Transmittal-2025/transmittal-jan.png','images/budget/Transmittal-2025/transmittal-feb.png', 'images/budget/Transmittal-2025/transmittal-march.png',
+         'images/budget/Transmittal-2025/transmittal-april.png', 'images/budget/Transmittal-2025/transmittal-may.png', 'images/budget/Transmittal-2025/transmittal-june.png',
+         'images/budget/Transmittal-2025/transmittal-july.png', 'images/budget/Transmittal-2025/transmittal-aug.png', 'images/budget/Transmittal-2025/transmittal-sep.png',
+         'images/budget/Transmittal-2025/transmittal-oct.png',  'images/budget/Transmittal-2025/transmittal-nov.png', 'images/budget/Transmittal-2025/transmittal-dec.png']},
 ];
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

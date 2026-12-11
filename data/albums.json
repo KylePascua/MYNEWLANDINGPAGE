@@ -81,7 +81,7 @@
     "SKamera Phase 1":
     {"title":"SKamera Phase 1",  "from":"ABYIP 2024", "amount":"28,015.10",
     "desc":"𝐏𝐀𝐆𝐏𝐀𝐏𝐀𝐓𝐈𝐁𝐀𝐘 𝐒𝐀 𝐒𝐄𝐆𝐔𝐑𝐈𝐃𝐀𝐃, 𝐂𝐂𝐓𝐕 𝐒𝐀 𝐊𝐎𝐌𝐔𝐍𝐈𝐃𝐀𝐃 𝐀𝐍𝐆 𝐊𝐀𝐓𝐀𝐏𝐀𝐓.",
-    "tag":"Other Services", "year":"Novermber 10 2024",
+    "tag":"Others", "year":"Novermber 10 2024",
     "order":9,
     "fb":"https://www.facebook.com/share/p/1APNrV6p8Y/"},
 
@@ -119,7 +119,7 @@
     "Office Supplies":
     {"title":"Office Supplies",  "from":"ABYIP", "amount":"23,140.42",
     "desc":"Restocking the office supply for maximum productivity!",
-    "tag":"Other Services", "year":"March 24, 2024",
+    "tag":"Others", "year":"March 24, 2024",
     "order":14,
     "fb":"https://www.facebook.com/share/p/1AYrmkuCkW/"},
 
@@ -190,7 +190,7 @@
     "Tentastic phase1":
     {"title":"Tentastic Phase 1",  "from":"SUBYIP 2024", "amount":"24,000",
     "desc":"SK Tent Phase 1",
-    "tag":"Other Services", "year":"September 2024",
+    "tag":"Others", "year":"September 2024",
     "order":24,
     "fb":""}
     
