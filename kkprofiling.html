@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>KK Profiling — SK Garit Norte</title>
+<link rel="icon" type="image/png" href="sgn.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<style>
+:root{--green:#72bf6a;--green-dark:#4a9e42;--green-darker:#2e6e28;--green-light:#e8f7e7;--gold:#f0b429;--ink:#1c2b1a;--ink-soft:#4a5e47;--bg:#f7fbf7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--bg);padding:1.5rem 1rem 3rem}
+.wrap{max-width:900px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.5rem;flex-wrap:wrap}
+header h1{font-family:'Poppins',sans-serif;font-size:1.5rem;color:var(--green-darker)}
+header a{font-family:'Poppins',sans-serif;font-size:.85rem;color:var(--green-dark);text-decoration:none;font-weight:600}
+.card{background:#fff;border:1px solid var(--green-light);border-radius:12px;padding:1.25rem;margin-bottom:1.25rem;box-shadow:0 2px 16px rgba(74,158,66,.08)}
+.card h2{font-family:'Poppins',sans-serif;font-size:1rem;color:var(--green-darker);border-left:3px solid var(--green);padding-left:.6rem;margin-bottom:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.9rem}
+.field label,.block>label.title{display:block;font-size:.8rem;font-weight:600;color:var(--ink-soft);margin-bottom:.3rem}
+.block>label.title{font-size:.85rem;font-weight:700;color:var(--ink)}
+.req{color:#c0392b}
+input[type=text],input[type=email],input[type=date],input[type=number],select{width:100%;padding:.6rem .75rem;border:1.5px solid #dfe5df;border-radius:8px;font-family:'Inter',sans-serif;font-size:.9rem;background:#fff;outline:none}
+input:focus,select:focus{border-color:var(--green)}
+input[readonly]{background:var(--green-light)}
+.opts{display:flex;flex-wrap:wrap;gap:.4rem .9rem;margin-top:.3rem}
+.opts label{display:flex;align-items:center;gap:.35rem;font-size:.88rem;cursor:pointer}
+.opts input{width:16px;height:16px;accent-color:var(--green-dark)}
+.block{margin-bottom:1rem}
+.block[hidden]{display:none}
+.span-2{grid-column:span 2}
+.actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1rem}
+.btn{font-family:'Poppins',sans-serif;font-weight:700;font-size:.92rem;padding:.8rem 1.6rem;border-radius:8px;border:none;cursor:pointer}
+.btn-save{background:var(--gold);color:var(--ink)}
+.btn-save:disabled{opacity:.6;cursor:not-allowed}
+.btn-reset{background:#eef2ee;color:var(--ink-soft)}
+@media(max-width:640px){.span-2{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><i class="fa-solid fa-clipboard-list"></i> KK Profiling Form</h1>
+    <a href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to site</a>
+  </header>
+
+  <form id="kkForm">
+    <input type="hidden" name="response_date" id="respDate"/>
+
+    <div class="card">
+      <h2>I. Profile</h2>
+      <div class="grid">
+        <div class="field"><label>First Name <span class="req">*</span></label><input type="text" name="first_name" required/></div>
+        <div class="field"><label>Middle Name</label><input type="text" name="middle_name"/></div>
+        <div class="field"><label>Last Name <span class="req">*</span></label><input type="text" name="last_name" required/></div>
+        <div class="field"><label>Suffix</label><input type="text" name="suffix" placeholder="Jr., Sr., III"/></div>
+        <div class="field"><label>Region</label><input type="text" name="region" value="2" readonly/></div>
+        <div class="field"><label>Province</label><input type="text" name="province" value="ISABELA" readonly/></div>
+        <div class="field"><label>City/Municipality</label><input type="text" name="city_municipality" value="ECHAGUE" readonly/></div>
+        <div class="field"><label>Barangay</label><input type="text" name="barangay" value="GARIT NORTE" readonly/></div>
+        <div class="field"><label>Purok/Zone</label><input type="text" name="purok_zone" required/></div>
+        <div class="field">
+          <label>Sex</label>
+          <select name="sex" required><option value="male">Male</option><option value="female">Female</option></select>
+        </div>
+        <div class="field"><label>Birthday</label><input type="date" name="birthday" id="birthday" required/></div>
+        <div class="field"><label>Age</label><input type="number" name="age" id="age" readonly/></div>
+        <div class="field span-2"><label>Email Address</label><input type="email" name="email" required/></div>
+        <div class="field"><label>Contact #</label><input type="text" name="contact_no" required/></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>II. Demographic Characteristics</h2>
+
+      <div class="block">
+        <label class="title" for="civil_status">Civil Status</label>
+        <select id="civil_status" name="civil_status" required>
+          <option value="">-- Select --</option>
+          <option>Single</option><option>Married</option><option>Widowed</option><option>Divorced</option>
+          <option>Separated</option><option>Annulled</option><option>Unknown</option><option>Live-in</option>
+        </select>
+      </div>
+
+      <div class="block">
+        <label class="title" for="youth_classification">Youth Classification</label>
+        <select id="youth_classification" name="youth_classification" required>
+          <option value="">-- Select --</option>
+          <option>In School Youth</option><option>Out of School Youth</option>
+          <option>Working Youth</option><option>Youth w/ Specific Needs</option>
+        </select>
+      </div>
+
+      <div class="block">
+        <label class="title">Special Status</label>
+        <div class="opts">
+          <label><input type="checkbox" name="person_w_disability" value="1"/> Person w/ Disability</label>
+          <label><input type="checkbox" name="children_in_conflict" value="1"/> Children in Conflict w/ Law</label>
+          <label><input type="checkbox" name="indigenous_people" value="1"/> Indigenous People</label>
+        </div>
+      </div>
+
+      <div class="block">
+        <label class="title" for="youth_age_group">Youth Age Group</label>
+        <select id="youth_age_group" name="youth_age_group" required>
+          <option value="">-- Select --</option>
+          <option>Child Youth (15-17 yrs old)</option>
+          <option>Core Youth (18-24 yrs old)</option>
+          <option>Young Adult (25-30 yrs old)</option>
+        </select>
+      </div>
+
+      <div class="block">
+        <label class="title" for="work_status">Work Status</label>
+        <select id="work_status" name="work_status" required>
+          <option value="">-- Select --</option>
+          <option>Student</option><option>Employed</option><option>Unemployed</option><option>Self-employed</option>
+          <option>Currently looking for a job</option>
+          <option>Not interested in looking for a job</option>
+        </select>
+      </div>
+
+      <div class="block">
+        <label class="title" for="educational_background">Educational Background</label>
+        <select id="educational_background" name="educational_background" required>
+          <option value="">-- Select --</option>
+          <option>Elementary Level</option><option>Elementary Graduate</option>
+          <option>High School Level</option><option>High School Graduate</option>
+          <option>Vocational Grad</option><option>College Level</option><option>College Grad</option>
+          <option>Masters Level</option><option>Masters Grad</option>
+          <option>Doctorate Level</option><option>Doctorate Grad</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>III. SK / KK Questions</h2>
+      <div class="grid">
+        <div class="block">
+          <label class="title" for="registered_sk_voter">Registered SK Voter?</label>
+          <select id="registered_sk_voter" name="registered_sk_voter" required>
+            <option value="">-- Select --</option><option value="yes">Yes</option><option value="no">No</option>
+          </select>
+        </div>
+        <div class="block">
+          <label class="title" for="voted_last_sk">Did you vote last SK election?</label>
+          <select id="voted_last_sk" name="voted_last_sk" required>
+            <option value="">-- Select --</option><option value="yes">Yes</option><option value="no">No</option>
+          </select>
+        </div>
+        <div class="block">
+          <label class="title" for="registered_national">Registered National Voter?</label>
+          <select id="registered_national" name="registered_national" required>
+            <option value="">-- Select --</option><option value="yes">Yes</option><option value="no">No</option>
+          </select>
+        </div>
+        <div class="block">
+          <label class="title" for="attended_kk_assembly">Attended a KK assembly?</label>
+          <select id="attended_kk_assembly" name="attended_kk_assembly" required>
+            <option value="">-- Select --</option><option value="yes">Yes</option><option value="no">No</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="yesBlock" class="block" hidden>
+        <label class="title" for="kk_assembly_times">If YES, how many times?</label>
+        <select id="kk_assembly_times" name="kk_assembly_times">
+          <option value="">-- Select --</option>
+          <option>1-2 times</option><option>3-4 times</option><option>5 and above</option>
+        </select>
+      </div>
+
+      <div id="noBlock" class="block" hidden>
+        <label class="title" for="kk_no_assembly_reason">If NO, why?</label>
+        <select id="kk_no_assembly_reason" name="kk_no_assembly_reason">
+          <option value="">-- Select --</option>
+          <option>There was no KK Assembly Meeting</option>
+          <option>Not interested to attend</option>
+          <option>Need to work</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button type="submit" class="btn btn-save" id="saveBtn"><i class="fa-solid fa-floppy-disk"></i> Save Profile</button>
+      <button type="reset" class="btn btn-reset">Clear Form</button>
+    </div>
+  </form>
+</div>
+
+<script>
+const SHEET_URL='https://script.google.com/macros/s/AKfycbyPP2tlSL64CpcgyL3NRumA9mt5tnI1QGfKS4hglqFukJ9wEGoiTfm4Lg6A_t1mZYHGLQ/exec';
+
+// Force uppercase for all text inputs except email
+document.querySelectorAll('input[type=text]').forEach(function(el){
+  el.addEventListener('input',function(){
+    const pos=this.selectionStart;
+    this.value=this.value.toUpperCase();
+    this.setSelectionRange(pos,pos);
+  });
+});
+
+// Auto-compute age from birthday
+document.getElementById('birthday').addEventListener('change',function(){
+  const b=new Date(this.value);
+  if(isNaN(b))return;
+  const t=new Date();
+  let age=t.getFullYear()-b.getFullYear();
+  const m=t.getMonth()-b.getMonth();
+  if(m<0||(m===0&&t.getDate()<b.getDate()))age--;
+  document.getElementById('age').value=age>=0?age:'';
+});
+
+// Show only the follow-up question that matches the KK assembly answer
+const attendSel=document.getElementById('attended_kk_assembly');
+const yesBlock=document.getElementById('yesBlock');
+const noBlock=document.getElementById('noBlock');
+const yesSel=document.getElementById('kk_assembly_times');
+const noSel=document.getElementById('kk_no_assembly_reason');
+
+function toggleKK(){
+  const v=attendSel.value;
+  yesBlock.hidden=v!=='yes';
+  noBlock.hidden=v!=='no';
+  yesSel.required=v==='yes';
+  noSel.required=v==='no';
+  if(v!=='yes') yesSel.value='';
+  if(v!=='no') noSel.value='';
+}
+attendSel.addEventListener('change',toggleKK);
+toggleKK();
+
+// Clear Form: reset runs before the fields clear, so update after it
+document.querySelector('button[type=reset]').addEventListener('click',()=>setTimeout(toggleKK,0));
+
+// Default the date to today
+document.getElementById('respDate').value=new Date().toISOString().slice(0,10);
+
+// Submit to Google Sheet
+document.getElementById('kkForm').addEventListener('submit',async function(e){
+  e.preventDefault();
+  if(this.dataset.sending==='1') return;
+  this.dataset.sending='1';
+  const btn=document.getElementById('saveBtn');
+  btn.disabled=true;
+
+  Swal.fire({
+    title:'Saving...',
+    text:'Please wait while we save your profile.',
+    allowOutsideClick:false,
+    didOpen:()=>Swal.showLoading()
+  });
+
+  try{
+    const fd=new FormData(this);
+    for(const [k,v] of [...fd.entries()]){
+      if(typeof v==='string' && k!=='email') fd.set(k,v.toUpperCase());
+    }
+    await fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:fd});
+    Swal.fire({
+      icon:'success',
+      title:'Profile Saved!',
+      text:'Thank you for completing your KK Profile.',
+      confirmButtonColor:'#4a9e42'
+    });
+    this.reset();
+    toggleKK();
+    document.getElementById('respDate').value=new Date().toISOString().slice(0,10);
+    document.getElementById('age').value='';
+  }catch(err){
+    Swal.fire({
+      icon:'error',
+      title:'Save Failed',
+      text:'Could not save. Check your connection and try again.',
+      confirmButtonColor:'#4a9e42'
+    });
+  }
+  btn.disabled=false;
+  setTimeout(()=>{ this.dataset.sending='0'; },3000);
+});
+</script>
+</body>
+</html>
