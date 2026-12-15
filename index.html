@@ -415,8 +415,8 @@ nav.nav-hidden{transform:translateY(-100%)}
     <button class="pill" data-tag="Agriculture">Agriculture</button>
     <button class="pill" data-tag="Education">Education</button>
     <button class="pill" data-tag="Governance">Governance</button>
-    <button class="pill" data-tag="Sports">Sports</button>
-    <button class="pill" data-tag="Others">Others</button>
+      <button class="pill" data-tag="Sports">Sports</button>
+      <button class="pill" data-tag="Other Services">Other Services</button>
   </div>
 </div>
   <div class="card-grid" id="projectGrid"></div>
@@ -742,12 +742,14 @@ function cardHTML(item,type,idx,hidden){
   const src=base+encodeURIComponent(item.folder)+'/cover.jpg';
   const icon=type==='p'?'fa-folder-open':'fa-image';
   const click=type==='p'?`openProjModal(${idx})`:`openGalModal(${idx})`;
-  const tag=(type==='p'&&item.tag)?`<span class="proj-tag">${esc(item.tag)}</span>`:'';
+  const tagList=(type==='p'&&item.tag)?String(item.tag).split(',').map(t=>t.trim()).filter(Boolean):[];
+  const tags=tagList.map(t=>`<span class="proj-tag">${esc(t)}</span>`).join(' ');
+  const tagsAttr=esc(tagList.join('|'));
   const year=item.year?`<span class="proj-year"><i class="fa-regular fa-calendar"></i> ${esc(item.year)}</span>`:'<span></span>';
   const view=type==='p'?'View Photos':'View';
   const budget=(type==='p'&&item.from)?`<div class="proj-budget"><i class="fa-solid fa-coins"></i> Budget from <strong>${esc(item.from)}</strong>${item.amount?` · ₱${esc(item.amount)}`:''}</div>`:'';
   const fb=(type==='p'&&item.fb)?`<a class="fb-link fb-icon" href="${esc(item.fb)}" target="_blank" rel="noopener noreferrer" title="Facebook Post" aria-label="Facebook Post" onclick="event.stopPropagation()"><i class="fa-brands fa-facebook"></i></a>`:'';
-  return `<div class="proj-card${hidden?' hidden':''}" onclick="${click}"><div class="proj-thumb"><img src="${src}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid ${icon}"></i></div></div><div class="proj-info">${tag}<div class="proj-title">${esc(item.title)}</div><div class="proj-desc">${esc(item.desc)}</div>${budget}<div class="proj-footer">${year}<span class="proj-view">${view} <i class="fa-solid fa-arrow-right"></i></span></div></div>${fb}</div>`;
+  return `<div class="proj-card${hidden?' hidden':''}" data-tags="${tagsAttr}" data-year="${esc(item.year)}" data-order="${item.order??999}" onclick="${click}"><div class="proj-thumb"><img src="${src}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><div class="proj-thumb-fb" style="display:none"><i class="fa-solid ${icon}"></i></div></div><div class="proj-info">${tags}<div class="proj-title">${esc(item.title)}</div><div class="proj-desc">${esc(item.desc)}</div>${budget}<div class="proj-footer">${year}<span class="proj-view">${view} <i class="fa-solid fa-arrow-right"></i></span></div></div>${fb}</div>`;
 }
 
 async function loadAlbums(){
@@ -988,10 +990,15 @@ function applyProjFilter(){
   const q=document.getElementById('projSearch').value.trim().toLowerCase();
   const isAll=activeTag==='all' && !q;
   const cards=[...document.querySelectorAll('#projectGrid .proj-card')];
+
   cards.forEach((card,i)=>{
-    const title=card.querySelector('.proj-title')?.textContent.toLowerCase()||'';
-    const tag=card.querySelector('.proj-tag')?.textContent||'';
-    const match=(activeTag==='all'||tag===activeTag)&&(!q||title.includes(q));
+    const title=(card.querySelector('.proj-title')?.textContent||'').toLowerCase();
+    const desc=(card.querySelector('.proj-desc')?.textContent||'').toLowerCase();
+    const tags=(card.dataset.tags||'').split('|');
+    const okTag=activeTag==='all'||tags.includes(activeTag);
+    const okText=!q||title.includes(q)||desc.includes(q)||tags.join(' ').toLowerCase().includes(q);
+    const match=okTag&&okText;
+
     if(isAll){
       // no filter active: keep the normal 4-card limit
       card.style.display='';
