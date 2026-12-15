@@ -207,7 +207,7 @@
     {"title":"SKeer-Fest 2026",
     "desc":"Highlights from the event",
     "year":"October 30 2026",
-    "order":1},
+    "order":31},
     
     "Anti-Rabies Vaccination Drive": 
     {"title":"Anti-Rabies Vaccination Drive 2026",
@@ -352,8 +352,12 @@
     "Campaign period": 
     {"title":"Partido SAGAD!", 
     "desc":"Highlights from the event",
-    "year":"2023","order":30}
-
+    "year":"2023","order":30},
+    
+    "History": 
+    {"title":"History of Barangay Garit Norte", 
+    "desc":"Where it all began",
+    "year":"2026","order":1}
 
   }
 }
