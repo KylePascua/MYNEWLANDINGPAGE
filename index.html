@@ -755,7 +755,7 @@ function cardHTML(item,type,idx,hidden){
 
 async function loadAlbums(){
   try{
-    const r=await fetch('albums.php',{cache:'no-store'});
+    const r=await fetch('data/albums_static.json',{cache:'no-store'});
     const data=await r.json();
     projects=data.projects||[];
     gallery=data.gallery||[];
@@ -1085,7 +1085,7 @@ loadAlbums();
     if(e.key==='ArrowLeft')move(-1);
   });
 
-  fetch('graduates.php',{cache:'no-store'})
+  fetch('data/graduates.json',{cache:'no-store'})
     .then(r=>r.json())
     .then(data=>{
       grads=data;
