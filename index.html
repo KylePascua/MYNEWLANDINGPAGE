@@ -543,7 +543,7 @@ nav.nav-hidden{transform:translateY(-100%)}
         <div class="contact-item"><div class="contact-icon"><i class="fa-brands fa-facebook"></i></div><div><div class="contact-item-label">Facebook Page</div><div class="contact-item-val"><a href="https://www.facebook.com/share/1MVnzx62Ts/" target="_blank" rel="noopener noreferrer">SK GARIT NORTE</a></div></div></div>
         <div class="contact-item"><div class="contact-icon"><i class="fa-solid fa-clipboard-list"></i></div><div><div class="contact-item-label">Youth Profiling</div><div class="contact-item-val"><a href="kkprofiling.html">Fill out KK Profiling Form</a></div></div></div>
       </div>
-      <form class="contact-form" id="contactForm" action="send-contact.php" method="POST">
+      <form class="contact-form" id="contactForm" action="https://formspree.io/f/mjyreloj" method="POST">
         <div class="form-row"><input type="text" name="name" placeholder="Your Name" required/><input type="email" name="email" placeholder="Email Address" required/></div>
         <input type="text" name="subject" placeholder="Subject"/>
         <textarea name="message" placeholder="Your message..." required></textarea>
@@ -979,7 +979,7 @@ document.getElementById('contactForm').addEventListener('submit',async function(
   const status=document.getElementById('formStatus');
   status.textContent='Sending...';
   try{
-    const res=await fetch('send-contact.php',{method:'POST',body:new FormData(this)});
+    const res=await fetch(this.action,{method:'POST',body:new FormData(this),headers:{'Accept':'application/json'}});
     status.textContent=await res.text();
     if(res.ok)this.reset();
   }catch(err){status.textContent='Network error. Please try again.';}
