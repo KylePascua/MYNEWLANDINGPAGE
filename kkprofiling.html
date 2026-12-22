@@ -102,15 +102,10 @@ input[readonly]{background:var(--green-light)}
         </div>
       </div>
 
-      <div class="block">
-        <label class="title" for="youth_age_group">Youth Age Group</label>
-        <select id="youth_age_group" name="youth_age_group" required>
-          <option value="">-- Select --</option>
-          <option>Child Youth (15-17 yrs old)</option>
-          <option>Core Youth (18-24 yrs old)</option>
-          <option>Young Adult (25-30 yrs old)</option>
-        </select>
-      </div>
+    <div class="block">
+      <label class="title" for="youth_age_group">Youth Age Group</label>
+      <input type="text" id="youth_age_group" name="youth_age_group" readonly placeholder="Auto-filled from birthday"/>
+    </div>
 
       <div class="block">
         <label class="title" for="work_status">Work Status</label>
@@ -191,7 +186,33 @@ input[readonly]{background:var(--green-light)}
 </div>
 
 <script>
-const SHEET_URL='https://script.google.com/macros/s/AKfycbyPP2tlSL64CpcgyL3NRumA9mt5tnI1QGfKS4hglqFukJ9wEGoiTfm4Lg6A_t1mZYHGLQ/exec';
+const SHEET_URL='https://script.google.com/macros/s/AKfycbxSlZtbJ1_zXzJ-I0jfb7fJ8RoYqFlPBk8hhol7Uir6t-OSo4Byp7TOlxwV72VxVn-pmA/exec';
+
+
+// Auto-compute age and youth age group from birthday
+document.getElementById('birthday').addEventListener('change',function(){
+  const b=new Date(this.value);
+  if(isNaN(b)){
+    document.getElementById('age').value='';
+    document.getElementById('youth_age_group').value='';
+    return;
+  }
+  const t=new Date();
+  let age=t.getFullYear()-b.getFullYear();
+  const m=t.getMonth()-b.getMonth();
+  if(m<0||(m===0&&t.getDate()<b.getDate()))age--;
+
+  document.getElementById('age').value=age>=0?age:'';
+  document.getElementById('youth_age_group').value=youthGroupFor(age);
+});
+
+// Map age to the youth age group
+function youthGroupFor(age){
+  if(age<0||isNaN(age)) return '';
+  if(age<=17) return 'Child Youth (15-17 yrs old)';
+  if(age<=24) return 'Core Youth (18-24 yrs old)';
+  return 'Young Adult (25-30 yrs old)';
+}
 
 // Force uppercase for all text inputs except email
 document.querySelectorAll('input[type=text]').forEach(function(el){
